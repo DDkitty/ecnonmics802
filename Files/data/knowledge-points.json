@@ -1,0 +1,786 @@
+[
+  {
+    "year": 2026,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "需求函数求解",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "价格效应",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "微观经济学",
+    "chapter": "外部性和公共物品",
+    "point": "公共物品",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "微观经济学",
+    "chapter": "外部性和公共物品",
+    "point": "公共资源",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "索罗稳态",
+    "count": 3
+  },
+  {
+    "year": 2026,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "黄金率稳态",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "宏观经济学",
+    "chapter": "短期宏观经济问题",
+    "point": "自然失业率",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "宏观经济学",
+    "chapter": "短期宏观经济问题",
+    "point": "奥肯定律",
+    "count": 1
+  },
+  {
+    "year": 2026,
+    "subject": "宏观经济学",
+    "chapter": "短期宏观经济问题",
+    "point": "反失业",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "需求函数求解",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "消费者均衡",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "价格效应",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "厂商利润最大化",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "微观经济学",
+    "chapter": "要素市场",
+    "point": "厂商的要素使用原则",
+    "count": 1
+  },
+  {
+    "year": 2025,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "增长核算方程",
+    "count": 4
+  },
+  {
+    "year": 2025,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "货币需求理论",
+    "count": 3
+  },
+  {
+    "year": 2025,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "流动性陷阱",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "消费者均衡",
+    "count": 2
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "弹性理论",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "消费者与生产者剩余",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "无谓损失",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "规模报酬",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "厂商成本最小化",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "边际成本与平均成本",
+    "count": 1
+  },
+  {
+    "year": 2024,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义",
+    "point": "均衡国民收入",
+    "count": 2
+  },
+  {
+    "year": 2024,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义",
+    "point": "乘数理论",
+    "count": 2
+  },
+  {
+    "year": 2024,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "经济增长理论",
+    "count": 3
+  },
+  {
+    "year": 2023,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "消费者均衡",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "现金补贴对市场均衡的影响",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "实物补贴对市场均衡的影响",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "现金补贴与实物补贴的差异",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "价格歧视",
+    "count": 2
+  },
+  {
+    "year": 2023,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "GDP计算",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "GDP平减指数计算",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "CPI计算",
+    "count": 1
+  },
+  {
+    "year": 2023,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "LM曲线与货币政策效果",
+    "count": 3
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "完全竞争市场均衡",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "税收对市场均衡的影响",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "无谓损失",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "生产扩展线",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "厂商成本最小化",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "微观经济学",
+    "chapter": "生产者行为",
+    "point": "最佳要素组合",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "均衡国民收入",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "非自愿存货",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "乘数理论",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "平衡预算乘数",
+    "count": 1
+  },
+  {
+    "year": 2022,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "LM方程与曲线",
+    "count": 3
+  },
+  {
+    "year": 2021,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "完全竞争市场均衡",
+    "count": 2
+  },
+  {
+    "year": 2021,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "技术进步对社会福利的影响",
+    "count": 2
+  },
+  {
+    "year": 2021,
+    "subject": "微观经济学",
+    "chapter": "完全竞争市场均衡与福利",
+    "point": "短期成本曲线",
+    "count": 3
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "资本平均使用年限",
+    "count": 1
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "索罗基本方程",
+    "count": 1
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "索罗稳态",
+    "count": 1
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "黄金率稳态",
+    "count": 1
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "货币需求理论",
+    "count": 1
+  },
+  {
+    "year": 2021,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "流动性陷阱",
+    "count": 2
+  },
+  {
+    "year": 2020,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "价格效应",
+    "count": 3
+  },
+  {
+    "year": 2020,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "消费者与生产者剩余",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "征税对社会福利的影响",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "补贴对社会福利的影响",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "GDP计算",
+    "count": 2
+  },
+  {
+    "year": 2020,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "GDP平减指数计算",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "CPI计算",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "宏观经济学",
+    "chapter": "国民收入核算理论",
+    "point": "通货膨胀率计算",
+    "count": 1
+  },
+  {
+    "year": 2020,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "短期供给变动对AD-AS模型的影响",
+    "count": 2
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "支付矩阵",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "占有策略均衡",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "纳什均衡",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "外部性与公共物品",
+    "point": "外部性",
+    "count": 3
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "消费者均衡",
+    "count": 2
+  },
+  {
+    "year": 2019,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "预算线",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "财政政策对AD-AS模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "技术进步对AD-AS模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2019,
+    "subject": "宏观经济学",
+    "chapter": "货币政策",
+    "point": "货币乘数",
+    "count": 2
+  },
+  {
+    "year": 2019,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "乘数理论",
+    "count": 2
+  },
+  {
+    "year": 2019,
+    "subject": "宏观经济学",
+    "chapter": "财政政策",
+    "point": "财政政策的时滞性",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "弹性理论",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "消费者与生产者剩余",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "补贴对市场均衡的影响",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "卡特尔模型",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "古诺模型",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "微观经济学",
+    "chapter": "外部性与公共物品",
+    "point": "外部性",
+    "count": 2
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "IS方程与曲线",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "LM方程与曲线",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "IS-LM均衡",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "货币政策对IS-LM模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "投资利率曲线",
+    "count": 2
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "乘数理论",
+    "count": 3
+  },
+  {
+    "year": 2018,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "平衡预算乘数",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "微观经济学",
+    "chapter": "消费者行为",
+    "point": "无差异曲线",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "微观经济学",
+    "chapter": "完全竞争者市场均衡与福利",
+    "point": "弹性理论",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "边际收益曲线",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "宏观经济学",
+    "chapter": "简单的凯恩斯主义模型",
+    "point": "持久收入消费理论",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "索罗稳态",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "财政政策对AD-AS模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2017,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "技术进步对AD-AS模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "卡特尔模型",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "古诺模型",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "囚徒困境",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "私人投资对经济的长短期影响",
+    "count": 2
+  },
+  {
+    "year": 2016,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "私人投资对经济的长期影响",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "货币需求理论",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "流动性陷阱",
+    "count": 1
+  },
+  {
+    "year": 2016,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "经济增长理论",
+    "count": 2
+  },
+  {
+    "year": 2015,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "卡特尔模型",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "微观经济学",
+    "chapter": "不完全竞争市场",
+    "point": "古诺模型",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "IS方程与曲线",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "LM方程与曲线",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "扩大的凯恩斯主义模型",
+    "point": "IS-LM均衡",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "一般的凯恩斯主义模型",
+    "point": "货币供给变动对AD-AS模型的影响",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "索罗剩余",
+    "count": 1
+  },
+  {
+    "year": 2015,
+    "subject": "宏观经济学",
+    "chapter": "长期宏观经济问题",
+    "point": "经济增长理论",
+    "count": 2
+  }
+]
