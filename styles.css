@@ -246,8 +246,7 @@ a {
 .main-content {
     padding: 10px 0;
     overflow-y: auto;
-    height: calc(100vh - 60px);
-    scroll-behavior: smooth;
+    min-height: calc(100vh - 60px);
 }
 
 /* 新增：header下方的两个内容区域 */

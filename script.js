@@ -4,10 +4,12 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // 定义有效的账号密码组合
     const validCredentials = [
-        { username: 'admin', password: 'admin123' },
+        { username: 'mu.wenjing', password: 'mu.wenjing' },
         { username: 'zephyr', password: 'zephyr802' },
-        { username: 'swufe', password: 'economics' },
-        { username: 'student', password: 'study802' }
+        { username: 'duan.zhifei', password: 'duan.zhifei' },
+        { username: 'ma.jinhao', password: 'ma.jinhao' },
+        { username: 'zhang.yifan', password: 'zhang.yifan' },
+        { username: 'pan.lei', password: 'pan.lei' }
     ];
     
     // 验证凭据的函数
