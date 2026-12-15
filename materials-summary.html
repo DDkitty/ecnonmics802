@@ -6,430 +6,159 @@
     <title>资料汇总 - 叮咚802</title>
     <link rel="stylesheet" href="styles.css">
     <style>
-        .materials-container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
+        .materials-container { max-width: 1000px; margin: 0 auto; padding: 36px 24px 64px; color: #20465a; }
+        .materials-title { text-align: center; font-size: 30px; line-height: 1.4; margin-bottom: 10px; }
+        .materials-intro { color: #526c7a; margin-bottom: 24px; }
+        .materials-nav { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 24px; border-bottom: 1px solid #dce9ef; }
+        .materials-nav a { padding: 9px 18px; border-radius: 8px; background: #eef8fc; color: #256581; text-decoration: none; font-weight: 600; }
+        .materials-nav a:hover { background: #dceff8; }
+        .resource-section { padding-top: 32px; scroll-margin-top: 24px; }
+        .resource-section h2 { text-align: center; font-size: 21px; margin-bottom: 16px; }
+        .resource-card { display: block; max-width: 720px; padding: 24px; border: 1px solid #b9ddea; border-radius: 14px; background: #f3fafe; color: inherit; text-decoration: none; transition: background-color 160ms ease, border-color 160ms ease; }
+        .textbook-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+        .textbook-grid .resource-card { display: flex; flex-direction: column; min-width: 0; max-width: none; }
+        .textbook-grid .resource-card p { margin-bottom: 22px; }
+        .textbook-grid .resource-footer { margin-top: auto; }
+        .resource-card:hover { background: #e8f5fc; border-color: #6caec9; }
+        .resource-card h3 { font-size: 19px; line-height: 1.6; overflow-wrap: anywhere; margin-bottom: 8px; }
+        .resource-card p { color: #526c7a; font-size: 15px; line-height: 1.8; }
+        .resource-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 22px; padding-top: 16px; border-top: 1px solid #d5e7ef; font-size: 14px; }
+        .resource-meta { color: #526c7a; }
+        .resource-action { display: inline-flex; align-items: center; gap: 8px; color: #176382; font-weight: 700; }
+        .resource-action svg { width: 18px; height: 18px; }
+        .resource-empty { color: #657882; padding: 0 0 24px; border-bottom: 1px solid #e4edf1; font-size: 15px; }
+        .materials-container a:focus-visible { outline: 3px solid #247a9d; outline-offset: 4px; }
+        .materials-container ::selection { background: #c9e9f7; color: #20465a; }
+        @media (max-width: 600px) {
+            .textbook-grid { grid-template-columns: minmax(0, 1fr); }
+            .materials-container { padding: 28px 18px 48px; }
+            .materials-title { font-size: 26px; }
+            .materials-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .materials-nav a { text-align: center; }
+            .resource-card { padding: 20px; }
+            .resource-footer { align-items: flex-start; flex-direction: column; }
         }
-        .materials-title {
-            color: #004494;
-            border-bottom: 2px solid #ff0000;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        .materials-nav {
-            background-color: #f5f5f5;
-            border-radius: 8px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-        .materials-nav ul {
-            display: flex;
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            border-radius: 8px;
-            overflow: hidden;
-            background-color: #FFF8DC;
-            transition: background-color 0.3s ease;
-        }
-        .materials-nav ul.active {
-            background-color: #FFE4E1;
-        }
-        .materials-nav .nav-item {
-            flex: 1;
-            text-align: center;
-            padding: 15px 10px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            color: #333;
-            font-weight: 500;
-            border-bottom: 3px solid transparent;
-        }
-        .materials-nav .nav-item:hover {
-            background-color: #e0e0e0;
-        }
-        .materials-nav .nav-item.active {
-            background-color: #ffffff;
-            color: #004494;
-            border-bottom: 3px solid #004494;
-            font-weight: bold;
-        }
-        .materials-content {
-            flex: 1;
-            padding: 20px;
-            background-color: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            min-height: 400px;
-        }
-        .tab-content {
-            display: none;
-        }
-        .tab-content.active {
-            display: block;
-            animation: fadeIn 0.3s ease;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .file-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-        .file-item {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 15px;
-            border-bottom: 1px solid #e0e0e0;
-            transition: background-color 0.3s ease;
-        }
-        .file-item:hover {
-            background-color: #f9f9f9;
-        }
-        .file-info {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            flex: 1;
-        }
-        .file-icon {
-            font-size: 2rem;
-            color: #0078FF;
-        }
-        .file-name {
-            color: #333;
-            font-size: 1rem;
-            flex: 1;
-        }
-        .download-btn {
-            padding: 8px 20px;
-            background-color: #0078FF;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            display: inline-block;
-        }
-        .download-btn:hover {
-            background-color: #0056cc;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 120, 255, 0.3);
-        }
-        .download-btn:active {
-            transform: translateY(0);
-        }
-        .empty-state {
-            text-align: center;
-            padding: 60px 20px;
-            color: #999;
-            font-size: 1.1rem;
-        }
-        .empty-state-icon {
-            font-size: 3rem;
-            margin-bottom: 15px;
-        }
-        @media (max-width: 768px) {
-            .materials-nav ul {
-                flex-direction: column;
-            }
-            .materials-nav .nav-item {
-                border-bottom: 1px solid #e0e0e0;
-                text-align: left;
-                padding-left: 20px;
-            }
-            .materials-nav .nav-item.active {
-                border-bottom: 1px solid #e0e0e0;
-                border-left: 3px solid #004494;
-            }
-            .file-item {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 10px;
-            }
-            .file-info {
-                width: 100%;
-            }
-            .download-btn {
-                width: 100%;
-                text-align: center;
-            }
-        }
+        @media (prefers-reduced-motion: reduce) { .resource-card { transition: none; } }
     </style>
+<link rel="stylesheet" href="assets/site-header.css">
+<link rel="stylesheet" href="assets/material-dialog.css">
 </head>
 <body>
     <div class="main-container">
         <header class="main-header">
-            <div class="header-left">
-                <img src="avatar.jpg" alt="用户头像" class="header-avatar" id="headerAvatar">
-            </div>
-            <nav class="main-nav">
-                <ul>
+            <div class="header-left"><img src="avatar.jpg" alt="用户头像" class="header-avatar" id="headerAvatar"></div>
+            <nav class="main-nav" aria-label="主导航"><ul>
                     <li><a href="main.html" class="nav-item">首页</a></li>
-                    <li><a href="exam-situation-analysis.html" class="nav-item">考情分析</a></li>
-                    <li><a href="admission-analysis.html" class="nav-item">考录分析</a></li>
-                    <li><a href="materials-summary.html" class="nav-item active">资料汇总</a></li>
+                    <li><a href="information-list.html" class="nav-item">信息列表</a></li>
                     <li><a href="knowledge-point-analysis.html" class="nav-item">考点分析</a></li>
-                    <li><a href="#" class="nav-item">答疑汇总</a></li>
-                    <li><a href="public-courses.html" class="nav-item">公共课</a></li>
                     <li><a href="Quiz/quiz-app.html" class="nav-item">刷题中心</a></li>
-                </ul>
-            </nav>
+                    <li><a href="materials-summary.html" class="nav-item active" aria-current="page">资料汇总</a></li>
+                    <li><a href="professional-tutoring.html" class="nav-item">专业课辅导</a></li>
+            </ul></nav>
         </header>
         
         <main class="main-content">
             <div class="materials-container">
                 <h1 class="materials-title">资料汇总</h1>
-                
-                <div class="materials-nav">
-                    <ul>
-                        <li class="nav-item active" data-tab="textbooks">教材</li>
-                        <li class="nav-item" data-tab="answer-sheets">答题卡</li>
-                        <li class="nav-item" data-tab="exam-papers">四套卷</li>
-                        <li class="nav-item" data-tab="summary">汇总</li>
-                    </ul>
-                </div>
-                
-                <div class="materials-content">
-                    <div class="tab-content active" id="textbooks">
-                        <ul class="file-list">
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）概念原理综合记忆手册.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）历年真题及详细参考答案.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）综合习题 汇编及详细解析.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）政治经济学考试大纲解析.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）西方经济学大纲解析.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财经济学政治经济学思维导图.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">(高鸿业)_西方经济学（宏观部分_第7版）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">(高鸿业)_西方经济学（微观部分_第7版）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财考研经济学2002-2006真题及其答案.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财考研经济学2007-2008真题及其答案.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西方经济学 微观部分 第八版 高鸿业主编.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西方经济学 宏观部分 第八版 高鸿业主编.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">平狄克《微观经济学》（第9版）笔记和课后习题详解.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">尼科尔森11版笔记和课后题.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">曼昆《宏观经济学》（第10版）笔记和课后习题.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">高鸿业《西方经济学（微观部分）》（第8版）课后习题详解.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">高鸿业《西方经济学（宏观部分）》（第8版）课后习题.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                        </ul>
+                <p class="materials-intro"> ⏰ 按类别查找备考资料，点击资料卡片查看详情或获取资料，后续不定期更新最新资料</p>
+                <nav class="materials-nav" aria-label="资料分类">
+                    <a href="#textbooks">教材资料</a>
+                    <a href="#exam-papers">四套卷</a>
+                    <a href="#answer-sheets">答题卡</a>
+                    <a href="#extended-materials">拓展资料</a>
+                </nav>
+                <section class="resource-section" id="textbooks" aria-labelledby="textbooks-title">
+                    <h2 id="textbooks-title">教材资料</h2>
+                    <div class="textbook-grid">
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="textbook-dialog">
+                            <h3>西财红宝书电子版教材集</h3>
+                            <p>红宝书机构出品的一套教材，包括教材，真题，练习题，概念原理等</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 2025版</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="gaohongye-dialog">
+                            <h3>【高鸿业】西方经济学教材及课后习题详解.zip</h3>
+                            <p>西财经济学考研（801&amp;802）西经默认教材</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 教材与习题详解</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="political-economy-dialog">
+                            <h3>【刘诗白】政治经济学教材（第四版）.zip</h3>
+                            <p>西财经济学考研（801&amp;802）政经默认教材</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 第四版</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="marx-project-dialog">
+                            <h3>【马工程】西方经济学教材第二版上下册.zip</h3>
+                            <p>包含马工程西方经济学教材及课后习题答案</p>
+                            <div class="resource-footer"><span class="resource-meta">免费资料 · 第二版</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="foreign-textbooks-dialog">
+                            <h3>范里安、曼昆、尼克尔森、平狄克教材和解析.zip</h3>
+                            <p>适用于对801和802经济学知识点拓展</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 教材与习题解析</span><span class="resource-action">查看详情</span></div>
+                        </button>
                     </div>
-                    
-                    <div class="tab-content active" id="answer-sheets">
-                        <ul class="file-list">
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">考研专业课自主命题答题纸（B4打印）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">全国硕士研究生入学统一考试（英语（一）试题答题卡）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">全国硕士研究生统一考试答题卡（思想政治理论）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">数学答题卡（21新大纲）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                        </ul>
+                </section>
+                <section class="resource-section" id="exam-papers" aria-labelledby="exam-papers-title">
+                    <h2 id="exam-papers-title">四套卷</h2>
+                    <div class="textbook-grid">
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="exam-papers-dialog">
+                            <h3>2024西财红宝书考前四套模拟卷</h3>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 考前模拟</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="exam-papers-dialog">
+                            <h3>2025西财红宝书考前四套模拟卷</h3>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 考前模拟</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="exam-papers-dialog">
+                            <h3>2026西财红宝书考前四套模拟卷</h3>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 考前模拟</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="exam-papers-dialog">
+                            <h3>2027西财红宝书考前四套模拟卷</h3>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 考前模拟</span><span class="resource-action">查看详情</span></div>
+                        </button>
                     </div>
-                    
-                    <div class="tab-content" id="exam-papers">
-                        <ul class="file-list">
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2024）西财考前4套模拟卷.zip</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2025）西财考前4套模拟卷（含热点分析）.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">（2026）西财考前4套模拟卷.zip</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                        </ul>
+                </section>
+                <section class="resource-section" id="answer-sheets" aria-labelledby="answer-sheets-title">
+                    <h2 id="answer-sheets-title">答题卡</h2>
+                    <div class="textbook-grid">
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="answer-sheets-dialog">
+                            <h3>各科目全套答题卡</h3>
+                            <p>包含数学、政治、英语、专业课自主命题答题卡</p>
+                            <div class="resource-footer"><span class="resource-meta">免费资料 · 可打印</span><span class="resource-action">查看详情</span></div>
+                        </button>
                     </div>
-                    
-                    <div class="tab-content" id="summary">
-                        <ul class="file-list">
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财考研宏观知识点汇总.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财考研微观知识点汇总.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                            <li class="file-item">
-                                <div class="file-info">
-                                    <span class="file-icon">📄</span>
-                                    <span class="file-name">西财802题型汇总.pdf</span>
-                                </div>
-                                <a href="https://pan.baidu.com/s/1VIR1orAiIVYpxfNqr_g3fA?pwd=68ea" class="download-btn" target="_blank">下载</a>
-                            </li>
-                        </ul>
+                </section>
+                <section class="resource-section" id="extended-materials" aria-labelledby="extended-materials-title">
+                    <h2 id="extended-materials-title">拓展资料</h2>
+                    <div class="textbook-grid">
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="case-analysis-dialog">
+                            <h3>政经资本主义各章节案例分析</h3>
+                            <p>考虑到政经资本主义部分知识点比较抽象，举例分析了政经资本主义各个知识点</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 原创案例分析</span><span class="resource-action">查看详情</span></div>
+                        </button>
+                        <button class="resource-card resource-dialog-trigger" type="button" aria-haspopup="dialog" aria-controls="guicai-materials-dialog">
+                            <h3>宏微观名词解释与考研真题（贵财）</h3>
+                            <p>贵财和西财考研参考书一致，贵财的部分真题对西财考研也有比较大的借鉴意义</p>
+                            <div class="resource-footer"><span class="resource-meta">资料介绍 · 名词解释与真题</span><span class="resource-action">查看详情</span></div>
+                        </button>
                     </div>
-                </div>
+                </section>
             </div>
         </main>
     </div>
     
     <script src="script.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const navItems = document.querySelectorAll('.materials-nav .nav-item');
-            const tabContents = document.querySelectorAll('.tab-content');
-            
-            navItems.forEach(item => {
-                item.addEventListener('click', function() {
-                    const tabId = this.getAttribute('data-tab');
-                    
-                    navItems.forEach(navItem => navItem.classList.remove('active'));
-                    this.classList.add('active');
-                    
-                    tabContents.forEach(content => content.classList.remove('active'));
-                    document.getElementById(tabId).classList.add('active');
-                });
-            });
-        });
-    </script>
+<dialog class="material-dialog" id="textbook-dialog" aria-labelledby="textbook-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="textbook-dialog-title">西财红宝书电子版教材集</h2><figure class="textbook-preview"><a href="assets/textbook-collection.jpg" target="_blank" rel="noopener noreferrer" aria-label="查看教材展示原图"><img src="assets/textbook-collection.jpg" alt="红宝书2027版纸质教材套装展示" width="1280" height="1283"></a><figcaption>教材套装展示（图为2027版纸质教材，本页电子资料为2025版）</figcaption></figure><p><strong>内容</strong>：西方经济学大纲解析、政治经济学大纲解析、历年真题及详细参考答案、经济综合习题汇编及解析、概念原理综合记忆手册、西财2002-2008年真题及其答案</p><p><strong>介绍</strong>：此套资料为西财红宝书最新的电子版资料（2025版），是面向西南财经大学经济学考研复习的系统化备考资料，也是西财考研学生较为常用、认可度较高的复习资料之一，能够满足报考801/802学生在不同阶段的备考需求。一般整个学习和复习阶段（基础阶段搭建知识体系、强化阶段做题巩固、冲刺阶段背诵记忆使用）都会围绕此套书进行展开。所以对于报考西财经济学相关专业、需要系统复习西方经济学与政治经济学的考生而言，具有较高的参考价值和实用价值。</p><p><strong>特别说明</strong>：电子版最新教材为2025版，因为后续红宝书机构不再公布电子版资料。需要纸质版资料的考生可以到红宝书官方店购买。不过一般每年的资料变化并不大，只有少数几处勘误、排版以及样式的优化。所以2025版电子版教材完全够用。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180" height="180"></article></dialog>
+
+<dialog class="material-dialog" id="gaohongye-dialog" aria-labelledby="gaohongye-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="gaohongye-dialog-title">高鸿业西方经济学教材及习题答案</h2><figure class="textbook-preview"><a href="assets/gaohongye-textbook.jpg" target="_blank" rel="noopener noreferrer"><img class="book-cover" src="assets/gaohongye-textbook.jpg" alt="高鸿业《西方经济学》微观部分第七版封面" width="800" height="800"></a><figcaption>教材封面展示 · 微观部分第七版</figcaption></figure><p><strong>内容</strong>：该套资料包含高鸿业（第7版和第8版）《西方经济学》宏观部分和微观部分以及课后习题详解</p><p><strong>介绍</strong>：西财经济学考研（801和802）的默认参考教材，系统性的讲述了宏微观经济学各章节的内容，是西财经济学考研必备的基础教材。对于之前没有接触过经济学，想要系统性的学习宏微观经济学的考生非常适用。教材里本身没有配备课后习题的参考答案，对于做完课后题想要自查的考生，此套资料配备有课后习题详解。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180"></article></dialog>
+<dialog class="material-dialog" id="political-economy-dialog" aria-labelledby="political-economy-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="political-economy-dialog-title">刘诗白政治经济学教材</h2><figure class="textbook-preview"><a href="assets/political-economy-textbook.png" target="_blank" rel="noopener noreferrer" aria-label="查看教材封面原图"><img src="assets/political-economy-textbook.png" alt="刘诗白《政治经济学》第四版教材封面" width="324" height="500"></a><figcaption>刘诗白《政治经济学》· 第四版</figcaption></figure><p><strong>内容</strong>：刘诗白政治经济学教材（第四版）</p><p><strong>介绍</strong>：刘诗白老师的《政治经济学》教材是西财801和802考研专业课中政治经济学的参考教材。全书共14章，包含了资本主义和社会主义两大部分，前部分梳理商品、货币、资本积累、再生产与经济危机等马克思主义政治经济学核心内容（资本主义部分），后部分结合当代经济发展与中国经济体制改革展开讲述了社会主义部分。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180"></article></dialog>
+<dialog class="material-dialog" id="marx-project-dialog" aria-labelledby="marx-project-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="marx-project-dialog-title">马工程西方经济学教材</h2><figure class="textbook-preview"><a href="assets/marx-project-textbook.png" target="_blank" rel="noopener noreferrer" aria-label="查看资料封面原图"><img src="assets/marx-project-textbook.png" alt="《西方经济学》第二版习题与解答封面" width="400" height="400"></a><figcaption>配套资料展示 · 《西方经济学》（第二版）习题与解答</figcaption></figure><p><strong>内容</strong>：马工程西方经济学教材（第二版）</p><p><strong>介绍</strong>：此套书并非西财经济学考研的参考教材，但是也可以用来参考，其核心框架与高鸿业西方经济学教材一样，二者在侧重点和编写风格上有些区别而已。如果目标院校指定马工程教材，建议以指定书目为准，必要时用高鸿业版辅助理解重难点与计算题型。</p><p><strong>🛒 该资料为免费内容，请扫码添加WeChat领取：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信免费领取资料" width="180"></article></dialog>
+<dialog class="material-dialog" id="foreign-textbooks-dialog" aria-labelledby="foreign-textbooks-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="foreign-textbooks-title">范里安、曼昆、尼科尔森、平狄克教材和解析</h2><div class="textbook-cover-row" aria-label="四本教材封面"><figure><a href="assets/foreign-textbook-varian.png" target="_blank" rel="noopener noreferrer" aria-label="查看范里安教材封面原图"><img src="assets/foreign-textbook-varian.png" alt="范里安教材封面"></a><figcaption>范里安</figcaption></figure><figure><a href="assets/foreign-textbook-mankiw.png" target="_blank" rel="noopener noreferrer" aria-label="查看曼昆教材封面原图"><img src="assets/foreign-textbook-mankiw.png" alt="曼昆教材封面"></a><figcaption>曼昆</figcaption></figure><figure><a href="assets/foreign-textbook-pindyck.png" target="_blank" rel="noopener noreferrer" aria-label="查看平狄克教材封面原图"><img src="assets/foreign-textbook-pindyck.png" alt="平狄克教材封面"></a><figcaption>平狄克</figcaption></figure><figure><a href="assets/foreign-textbook-nicholson.png" target="_blank" rel="noopener noreferrer" aria-label="查看尼科尔森教材封面原图"><img src="assets/foreign-textbook-nicholson.png" alt="尼科尔森教材封面"></a><figcaption>尼科尔森</figcaption></figure></div><p><strong>内容</strong>：范里安《微观经济学 现代观点（第9版）》、曼昆《经济学原理（第10版）》、尼科尔森《微观经济学（第9版 ）》、平狄克《微观经济学（第9版）》以及每本书对应的习题及参考答案</p><p><strong>介绍</strong>：这些国外教材可以作为西财或者其他学校经济学考研的拓展部分，西财考研的题偶尔会超出
+高鸿业教材的范围，或在高鸿业讲得较简的内容上提高要求，因此可根据考纲、真题和红宝书提示，对这几本国外教材进行定点查阅、按需补充，重点补充高鸿业未充分覆盖的经济学表达、图形工具、数理推导和中级分析视角。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180"></article></dialog>
+<dialog class="material-dialog" id="exam-papers-dialog" aria-labelledby="exam-papers-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="exam-papers-dialog-title">西财红宝书考前四套模拟卷</h2><figure class="textbook-preview"><a href="assets/exam-papers-preview.png" target="_blank" rel="noopener noreferrer" aria-label="查看四套卷资料原图"><img src="assets/exam-papers-preview.png" alt="2024至2027年西财考前四套模拟卷文件列表" width="1282" height="492"></a></figure><p><strong>内容</strong>：红宝书考前四套模拟卷（标题卡片对应年份）</p><p><strong>介绍</strong>：红宝书机构根据往年真题风格和考察知识点对当年经济学（801和802）考研出的预测模拟卷，一共四套卷子。801和802都适用。如果购买了红宝书的官方正版资料，到11月底在官方app上获取，如果用的影印版资料或者往年电子版资料，官网需要单独购买（100元），缺点是有些贵。也可以扫下列二维码加VX 5折购买。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180"></article></dialog>
+<dialog class="material-dialog" id="answer-sheets-dialog" aria-labelledby="answer-sheets-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="answer-sheets-dialog-title">答题卡</h2><figure class="textbook-preview"><a href="assets/answer-sheets-preview.png" target="_blank" rel="noopener noreferrer" aria-label="查看答题卡资料原图"><img src="assets/answer-sheets-preview.png" alt="数学、政治、英语及专业课自主命题答题卡文件列表" width="970" height="488"></a></figure><p><strong>内容</strong>：数学、政治、英语、专业课自主命题答题卡</p><p><strong>介绍</strong>：适用于自测时规范答题使用，可打印出来使用。</p><p><strong>🛒 该资料为免费内容，如需要请添加WeChat领取：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信免费领取答题卡" width="180"></article></dialog>
+<dialog class="material-dialog" id="case-analysis-dialog" aria-labelledby="case-analysis-dialog-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="case-analysis-dialog-title">政治经济学各章节案例分析</h2><figure class="textbook-preview"><a href="assets/case-analysis-preview.png" target="_blank" rel="noopener noreferrer" aria-label="查看案例分析资料原图"><img src="assets/case-analysis-preview.png" alt="政治经济学资本主义各章节案例助记文件列表" width="1204" height="828"></a></figure><p><strong>内容</strong>：政治经济学中资本主义部分的知识点案例分析</p><p><strong>介绍</strong>：政治经济学资本主义部分有些知识点较为抽象，仅靠概念记忆不易理解。结合现实生活中的典型案例，可以把抽象范畴具象化，使概念更直观、逻辑更清晰。为此，我对资本主义部分各章节知识点进行了系统梳理和案例分析，围绕核心概念、基本原理及其逻辑关系，选取贴近现实、具有解释力的案例，帮助学生更好地理解资本主义知识点的含义和逻辑关系。</p><p><strong>注</strong>：该资料完全由本人手工整理。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买案例分析资料" width="180"></article></dialog>
+<dialog class="material-dialog" id="guicai-materials-dialog" aria-labelledby="guicai-materials-title"><button type="button" class="textbook-dialog-close" aria-label="关闭资料介绍" autofocus>×</button><article><h2 id="guicai-materials-title">宏微观名词解释与考研真题（贵财）</h2><figure class="textbook-preview"><a href="assets/guicai-materials-preview.png" target="_blank" rel="noopener noreferrer" aria-label="查看资料文件列表原图"><img src="assets/guicai-materials-preview.png" alt="宏微观名词解释、计算题与宏观经济学主要公式汇总文件列表" width="884" height="584"></a></figure><p><strong>内容</strong>：微观名词解释、宏观名词解释、宏微观计算题、宏观经济学主要公式汇总</p><p><strong>介绍</strong>：本套资料收录贵州财经大学经济学考研历年真题及相关资料。贵财与西财经济学考研参考书基本一致，知识框架相近，但题型设置和出题风格略有不同。资料中收录的贵财计算题，部分在命题思路和解题方法上对西财考研具有较好的借鉴意义，有助于拓宽计算题知识面、补充题型视角。建议将本资料作为西财考研计算题的拓展参考。</p><p><strong>🛒 该资料为付费内容，如需购买请扫码添加WeChat：</strong></p><img class="textbook-contact-qr" src="assets/contact-wechat-qr.png" alt="扫码添加微信咨询购买" width="180"></article></dialog>
+<script src="assets/material-dialog.js"></script>
 </body>
 </html>

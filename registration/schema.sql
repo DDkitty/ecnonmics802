@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS invitations (
+    digest TEXT PRIMARY KEY NOT NULL,
+    phone TEXT UNIQUE
+);

@@ -1,0 +1,13 @@
+/* Shared navigation for the seven main sections. */
+.main-header{box-sizing:border-box;display:flex;align-items:center;flex-direction:row;gap:0;width:100%;height:60px;min-height:60px;padding:10px 40px;background:#87ceeb;box-shadow:0 4px 12px rgba(0,0,0,.1);flex-shrink:0;text-align:left;font-family:"Microsoft YaHei",Arial,sans-serif;font-size:16px;line-height:normal}
+.main-header .header-left{flex-shrink:0;margin:0 30px 0 0}
+.main-header .header-avatar{box-sizing:border-box;display:block;width:40px;height:40px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 8px rgba(0,0,0,.1);object-fit:cover}
+.main-header .main-nav{min-width:0;overflow-x:auto}
+.main-header .main-nav ul{display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:0;list-style:none;margin:0;padding:0}
+.main-header .main-nav li{list-style:none;margin:0;padding:0;flex-shrink:0}
+.main-header .main-nav .nav-item{display:block;padding:12px 20px;margin:0 5px;color:#fff;text-decoration:none;font-size:16px;font-weight:bold;line-height:normal;white-space:nowrap;border-radius:30px;transition:background .3s}
+.main-header .main-nav .nav-item:hover,.main-header .main-nav .nav-item.active{background:rgba(255,255,255,.3);color:#fff;text-decoration:none}
+.main-header .main-nav .nav-item:focus-visible{outline:2px solid #20465a;outline-offset:-2px}
+@media(max-width:700px){.main-header{padding:10px 16px}.main-header .header-left{margin-right:10px}.main-header .main-nav .nav-item{padding:10px 12px;margin:0 2px;font-size:13px}}
+
+.main-header .header-avatar{cursor:default;pointer-events:none}
