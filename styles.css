@@ -929,3 +929,15 @@ a {
         font-size: 1.2rem;
     }
 }
+
+.login-form .auth-link {
+    background: transparent;
+    border: 0;
+    color: #214978;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+}
+#keyHint, #authStatus { font-size: 0.875rem; line-height: 1.5; }
+#keyHint { margin-bottom: 1rem; }
+#authStatus:not(:empty) { margin-top: 1rem; }

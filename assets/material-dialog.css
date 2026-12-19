@@ -1,0 +1,24 @@
+button.resource-dialog-trigger{font:inherit;text-align:left;cursor:pointer;width:100%}
+.material-dialog{box-sizing:border-box;width:min(760px,calc(100% - 32px));max-height:85vh;margin:auto;padding:36px;border:1px solid #d4e6ef;border-radius:16px;color:#20465a;background:white;box-shadow:0 20px 80px #12344733;overflow-y:auto}
+.material-dialog::backdrop{background:rgba(16,40,55,.5)}
+.material-dialog h2{margin:0 38px 24px 0;font-size:24px;line-height:1.5}
+.material-dialog p{font-size:16px;line-height:1.9;margin:0 0 20px;overflow-wrap:anywhere}
+.textbook-dialog-close{position:sticky;top:0;float:right;width:34px;height:34px;border:0;border-radius:50%;background:#eef7fc;color:#20465a;font-size:26px;cursor:pointer}
+.textbook-contact-qr{display:block;width:180px;height:auto;max-width:100%;margin:20px auto 0}
+.resource-dialog-trigger:focus-visible,.textbook-dialog-close:focus-visible{outline:3px solid #247a9d;outline-offset:3px}
+@media(max-width:600px){.material-dialog{padding:24px}.material-dialog h2{font-size:21px}}
+
+.material-dialog .textbook-preview{clear:both;margin:0 0 28px;text-align:center}
+.material-dialog .textbook-preview a{display:block;width:fit-content;max-width:100%;margin:auto;border-radius:10px;overflow:hidden}
+.material-dialog .textbook-preview img{display:block;width:auto;height:auto;max-width:100%;max-height:300px;margin:auto;border-radius:10px}
+.material-dialog .textbook-preview figcaption{margin-top:10px;color:#607787;font-size:12px;line-height:1.7}
+.material-dialog .textbook-preview a:focus-visible{outline:3px solid #247a9d;outline-offset:3px}
+@media(max-width:600px){.material-dialog .textbook-preview img{max-height:240px}}
+
+.material-dialog .textbook-cover-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;clear:both;margin:0 0 28px}
+.material-dialog .textbook-cover-row figure{min-width:0;margin:0;text-align:center}
+.material-dialog .textbook-cover-row a{display:block;border-radius:6px}
+.material-dialog .textbook-cover-row img{display:block;width:100%;height:180px;object-fit:contain}
+.material-dialog .textbook-cover-row figcaption{margin-top:8px;font-size:13px;color:#607787}
+.material-dialog .textbook-cover-row a:focus-visible{outline:3px solid #247a9d;outline-offset:3px}
+@media(max-width:600px){.material-dialog .textbook-cover-row{gap:8px}.material-dialog .textbook-cover-row img{height:100px}.material-dialog .textbook-cover-row figcaption{font-size:11px}}

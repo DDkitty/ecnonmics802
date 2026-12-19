@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="registration-api" content="">
     <title>叮咚802 - 登录</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,13 +14,13 @@
                 <img src="avatar.jpg" alt="卡通头像" class="avatar" id="avatar">
             </div>
             <div class="site-info">
-                <p class="site-title"><strong>叮咚猫 经济学801/802</strong></p>
-                <p class="site-description">本平台由本站管理员（Zephyr）专为西南财经大学经济学801/802专业考生设计并维护，旨在帮助考生系统掌握历年考情与核心学习资料，同时也能为其他经济学相关专业课提供有价值的补充与借鉴。目前网站处于测试阶段，期待每一位使用者能贡献您的修改建议，助力平台完善。</p>
+                <p class="site-title"><strong>小财一站通（801/802）</strong></p>
+                <p class="site-description">本站致力于为西财801/802经济学考研学子搭建信息聚合平台，整合院校资讯、真题资料和刷题程序，减少信息差和信息搜集成本，把更多时间用在知识学习、真题训练和能力提升等更有价值的地方，让备考更高效。</p>
             </div>
         </div>
         <div class="login-right">
             <div class="login-form">
-                <h2>用户登录</h2>
+                <h2 id="authTitle">欢迎登录</h2>
                 <form id="loginForm">
                     <div class="input-group">
                         <label for="username">账号:</label>
@@ -30,8 +31,21 @@
                         <input type="password" id="password" name="password" required>
                     </div>
                     <button type="submit" class="login-btn">登录</button>
-                    <p class="admin-note">账密请联系管理员添加</p>
                 </form>
+                <form id="registerForm" hidden>
+                    <div class="input-group">
+                        <label for="registerPhone">手机号</label>
+                        <input id="registerPhone" type="tel" autocomplete="tel-national" pattern="1[3-9][0-9]{9}" maxlength="11" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="registerKey">管理员提供的密钥</label>
+                        <input id="registerKey" type="password" required aria-describedby="keyHint">
+                    </div>
+                    <p id="keyHint">注册后，使用手机号作为账号、密钥作为密码登录。</p>
+                    <button type="submit" class="login-btn">注册</button>
+                    <p class="admin-note"><button type="button" class="auth-link" id="backToLogin">返回登录</button></p>
+                </form>
+                <p id="authStatus" role="status"></p>
             </div>
         </div>
     </div>

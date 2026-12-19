@@ -1,0 +1,1599 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "key": "2022-801-micro-2201-X1",
+      "questionCode": "2201 X1",
+      "year": 2022,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2201 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/2201-x1-income-consumption.png",
+          "width": 332,
+          "height": 290,
+          "placement": "before-marker",
+          "marker": "（2）",
+          "caption": "收入消费曲线示意图",
+          "alt": "收入消费曲线：预算线平行向外移动，各消费者均衡点形成从原点向右上方延伸的曲线。"
+        },
+        {
+          "src": "assets/answer-images/2201-x1-price-consumption.png",
+          "width": 752,
+          "height": 242,
+          "placement": "answer-end",
+          "caption": "价格消费曲线示意图（左：商品 X；右：商品 Y）",
+          "alt": "左图为商品 X 的水平价格消费曲线，右图为商品 Y 的竖直价格消费曲线。"
+        }
+      ]
+    },
+    {
+      "key": "2022-801-macro-2201-X4",
+      "questionCode": "2201 X4",
+      "year": 2022,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【2201 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/2201-x4-keynesian-cross-equilibrium.png",
+          "width": 746,
+          "height": 406,
+          "placement": "before-marker",
+          "marker": "（2）",
+          "caption": "凯恩斯交叉图与均衡收入",
+          "alt": "支出与收入坐标图：45 度线 Y 等于 AE，与计划支出线 PE 相交于均衡点 E；消费函数位于计划支出线下方，两者的垂直距离为投资与政府购买 i 加 g。"
+        },
+        {
+          "src": "assets/answer-images/2201-x4-unplanned-inventory-adjustment.png",
+          "width": 724,
+          "height": 386,
+          "placement": "before-marker",
+          "marker": "（3）",
+          "caption": "非计划存货投资与产出向均衡水平调整",
+          "alt": "AE 支出与收入产出图：计划支出线 AE 与 45 度线相交于均衡产出 Y0；产出为 Y1 时非计划存货投资 IU 为正，产出为 Y2 时 IU 为负，产出均向 Y0 调整。"
+        }
+      ]
+    },
+    {
+      "key": "2023-802-macro-2302-X4",
+      "questionCode": "2302 X4",
+      "year": 2023,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【2302 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/2302-x4-lm-regions-monetary-expansion.png",
+          "width": 1098,
+          "height": 392,
+          "placement": "before-marker",
+          "marker": "（1）在 LM 曲线的古典区域",
+          "caption": "LM 曲线不同区域中扩张性货币政策的效果",
+          "alt": "三幅 IS-LM 图分别表示扩张性货币政策使 LM1 右移至 LM2：在古典区域产出由 y1 大幅增加至 y2；在中间区域产出有所增加；在萧条区域产出几乎不变。"
+        }
+      ]
+    },
+    {
+      "key": "2020-801-macro-2001-X3",
+      "questionCode": "2001 X3",
+      "year": 2020,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【2001 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/2001-x3-ad-curve-derivation.png",
+          "width": 390,
+          "height": 610,
+          "placement": "before-marker",
+          "marker": "从推导中可以看到",
+          "caption": "利用 IS-LM 模型推导总需求曲线",
+          "alt": "上下两图展示总需求曲线的推导：价格由 P1 降至 P2 时，实际货币供给增加，LM 曲线右移，IS-LM 均衡由 E1 移至 E2，产出由 y1 增至 y2；对应点 D1、D2 形成向右下方倾斜的 AD 曲线。"
+        },
+        {
+          "src": "assets/answer-images/2001-x3-extreme-keynesian-fiscal-policy.png",
+          "width": 478,
+          "height": 360,
+          "placement": "before-marker",
+          "marker": "在达到充分就业以前",
+          "caption": "极端凯恩斯总供给曲线下政府购买增加的效果",
+          "alt": "价格与产出图：极端凯恩斯总供给曲线在充分就业产出 yf 之前为水平线、之后为垂直线。总需求由 AD1 右移至 AD2 时产出增加而价格不变；达到 yf 后由 AD3 右移至 AD4 时价格上升而产出不变。"
+        }
+      ]
+    },
+    {
+      "key": "2019-801-macro-1901-X3",
+      "questionCode": "1901 X3",
+      "year": 2019,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1901 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1901-x3-vertical-aggregate-supply.png",
+          "width": 400,
+          "height": 318,
+          "placement": "before-marker",
+          "marker": "（3）由（1）知",
+          "caption": "名义工资弹性条件下的总供给曲线",
+          "alt": "价格 P 与总产量 Q 坐标图：总供给曲线 AS 在产量 Q 等于 80 处为垂直线，表示价格水平变化时总产量保持为 80。"
+        }
+      ]
+    },
+    {
+      "key": "2020-802-macro-2002-X4",
+      "questionCode": "2002 X4",
+      "year": 2020,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【2002 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/2002-x4-earthquake-supply-shock.png",
+          "width": 390,
+          "height": 304,
+          "placement": "before-marker",
+          "marker": "（2）以上变化会造成滞胀现象",
+          "caption": "地震造成的负向总供给冲击",
+          "alt": "价格与产出图：地震使总供给曲线由 AS1 向左移动至 AS2，均衡点由 E1 移至 E2，均衡产出由 y1 降至 y2，价格水平由 P1 升至 P2。"
+        }
+      ]
+    },
+    {
+      "key": "2019-802-macro-1902-X4",
+      "questionCode": "1902 X4",
+      "year": 2019,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1902 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/1902-x4-tax-and-technology-supply-effects.png",
+          "width": 992,
+          "height": 406,
+          "placement": "answer-end",
+          "caption": "短期减税与长期技术进步的总需求—总供给效应",
+          "alt": "左图表示短期减税使总供给由 AS 右移至 AS′、总需求也右移，均衡由 A 移至 B，产出增加；右图表示长期技术进步使垂直总供给曲线由 AS 右移至 AS′，潜在产出由 Yf 增至 Y*，均衡由 A 移至 B。"
+        }
+      ]
+    },
+    {
+      "key": "2018-801-macro-1801-X3",
+      "questionCode": "1801 X3",
+      "year": 2018,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1801 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1801-x3-as-curve-models.png",
+          "width": 1224,
+          "height": 346,
+          "placement": "before-marker",
+          "marker": "④一般AD-AS模型解释",
+          "caption": "古典、凯恩斯与常规总供给曲线",
+          "alt": "三幅价格与产出图：左图为充分就业产出 yf 处的垂直古典总供给曲线；中图为潜在产出前水平、之后垂直的凯恩斯总供给曲线；右图为从萧条区域 C1 向充分就业附近逐渐变陡的常规总供给曲线 C2。"
+        },
+        {
+          "src": "assets/answer-images/1801-x3-expansionary-demand-policy.png",
+          "width": 410,
+          "height": 332,
+          "placement": "before-marker",
+          "marker": "（3）由上分析可知",
+          "caption": "一般 AD–AS 模型中的扩张性总需求政策",
+          "alt": "价格与产出图：总需求曲线依次由 AD1 右移至 AD2、AD3，均衡点由 E1 移至 E2、E3；产出由 y1 增至 y2、y3，价格由 P1 升至 P2、P3，随着总供给曲线变陡，产出增幅减小而价格涨幅扩大。"
+        }
+      ]
+    },
+    {
+      "key": "2017-802-macro-1702-X2",
+      "questionCode": "1702 X2",
+      "year": 2017,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1702 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/1702-x2-savings-steady-state.png",
+          "width": 390,
+          "height": 310,
+          "placement": "before-marker",
+          "marker": "从稳态$A$到稳态$A'$的转变过程中",
+          "caption": "储蓄率提高对索罗稳态水平的影响",
+          "alt": "索罗模型图：储蓄率提高使储蓄曲线由 sf(k) 上移至 s′f(k)，稳态人均资本由 k* 增至 k′*，稳态人均产出由 y* 增至 y′*。"
+        },
+        {
+          "src": "assets/answer-images/1702-x2-savings-transition-paths.png",
+          "width": 1000,
+          "height": 694,
+          "placement": "answer-end",
+          "caption": "储蓄率提高后的过渡路径与增长率变化",
+          "alt": "三幅时间路径图：储蓄率在 t0 从 s 跳升到 s′；有效人均产出逐步由 y* 增至 y′*；总产出增长率在 t0 暂时上升，随后在 t1 回落至 n+g。"
+        }
+      ]
+    },
+    {
+      "key": "2017-802-macro-1702-X3",
+      "questionCode": "1702 X3",
+      "year": 2017,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1702 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1702-x3-technology-long-run-supply.png",
+          "width": 452,
+          "height": 336,
+          "placement": "before-marker",
+          "marker": "(2) 如右图",
+          "caption": "技术进步使长期总供给曲线右移",
+          "alt": "价格与产出图：技术进步使垂直的长期总供给曲线由 LAS 右移至 LAS′，充分就业产出由 yf 增至 yf′；总需求 AD 不变，价格水平由 P1 降至 P2。"
+        },
+        {
+          "src": "assets/answer-images/1702-x3-tax-cut-short-run-supply.png",
+          "width": 438,
+          "height": 344,
+          "placement": "before-marker",
+          "marker": "(3) 这两种方式",
+          "caption": "减税使短期总供给曲线右移",
+          "alt": "价格与产出图：长期总供给 LAS 保持不变，减税使短期总供给由 SAS 右移至 SAS′；在总需求 AD 不变时，短期产出增加、价格水平下降，但变化幅度小于长期总供给右移。"
+        }
+      ]
+    },
+    {
+      "key": "2016-801-macro-1601-X1",
+      "questionCode": "1601 X1",
+      "year": 2016,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1601 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/1601-x1-demand-shock-policy-response.png",
+          "width": 980,
+          "height": 382,
+          "placement": "before-marker",
+          "marker": "（3）古典学派认为",
+          "caption": "国外订单减少后的政策干预与长期调整",
+          "alt": "左图表示国外订单减少使总需求由 AD0′ 左移至 AD0，扩张性财政政策再使总需求右移，产出由 y1 恢复至 y2、价格由 P1 回升至 P2；右图表示政府不干预时，在垂直长期总供给 LRAS 下，产出维持充分就业水平 yf，价格由 P0 降至 P1。"
+        }
+      ]
+    },
+    {
+      "key": "2016-802-macro-1602-X3",
+      "questionCode": "1602 X3",
+      "year": 2016,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1602 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1602-x3-private-investment-ad-as.png",
+          "width": 1062,
+          "height": 298,
+          "placement": "before-marker",
+          "marker": "（2）古典学派认为",
+          "caption": "私人投资增加对经济的短期与长期影响",
+          "alt": "左右两幅 AD-AS 图：左图表示短期私人投资增加使总需求由 AD0 右移至 AD0′，均衡由 E0 移至 E1，产出由 y0 增至 y1、价格由 P0 升至 P1；右图表示长期总供给在充分就业产出 yf 处垂直，总需求右移后产出不变而价格由 P0 升至 P1。"
+        },
+        {
+          "src": "assets/answer-images/1602-x3-private-investment-solow.png",
+          "width": 490,
+          "height": 318,
+          "placement": "answer-end",
+          "caption": "私人投资增加在新古典增长模型中的长期影响",
+          "alt": "人均产出与人均资本图：私人投资或储蓄增加使投资曲线由 I 等于 S 上移至 I′ 等于 S′，稳态人均资本由 k* 增至 k′*，稳态人均产出由 y* 增至 y′*。"
+        }
+      ]
+    },
+    {
+      "key": "2017-801-macro-1701-X1",
+      "questionCode": "1701 X1",
+      "year": 2017,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1701 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/1701-x1-cost-push-inflation.png",
+          "width": 1246,
+          "height": 330,
+          "placement": "before-marker",
+          "marker": "（2）若政府使用政策",
+          "caption": "成本推动型通货膨胀及紧缩性需求政策的影响",
+          "alt": "三幅宏观经济图：左图表示成本上升使总供给由 AS1 左移至 AS2，产出由 y1 降至 y2、价格由 P1 升至 P2；中图表示价格上升使 LM 曲线由 LM(P1) 左移至 LM(P2)，产出下降、利率上升；右图表示紧缩性政策使总需求由 AD1 左移至 AD2，价格下降但产出也下降。"
+        }
+      ]
+    },
+    {
+      "key": "2018-801-macro-1801-X4",
+      "questionCode": "1801 X4",
+      "year": 2018,
+      "course": "801",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【1801 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/1801-x4-solow-income-strategies.png",
+          "width": 1004,
+          "height": 368,
+          "placement": "before-marker",
+          "marker": "提高储蓄率在长期不能影响稳态增长率",
+          "caption": "提高储蓄率与降低人口增长率对索罗稳态的影响",
+          "alt": "两幅索罗模型图：图一表示储蓄率提高使储蓄曲线由 s2f(k) 上移至 s2′f(k)，稳态资本由 k2 增至 k2′、稳态产出由 y2 增至 y2′；图二表示人口增长率下降使资本持平线顺时针旋转，稳态资本和产出同样提高。"
+        }
+      ]
+    },
+    {
+      "key": "2017-802-micro-1702-X4",
+      "questionCode": "1702 X4",
+      "year": 2017,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1702 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/1702-x4-indifference-curves.png",
+          "width": 1228,
+          "height": 288,
+          "placement": "before-marker",
+          "marker": "边际替代率是在维持效用水平不变",
+          "caption": "五位居民 A、B、C、D、E 的无差异曲线",
+          "alt": "居民 A 和 B 的无差异曲线为不同斜率的向下直线，C 为竖直线，D 为水平线，E 为拐点位于 Y=X 上的直角曲线。"
+        }
+      ]
+    },
+    {
+      "key": "2020-802-micro-2002-X1",
+      "questionCode": "2002 X1",
+      "year": 2020,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2002 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/2002-x1-price-effects.png",
+          "width": 394,
+          "height": 362,
+          "placement": "before-marker",
+          "marker": "（4）",
+          "caption": "替代效应、收入效应与总效应示意图",
+          "alt": "商品价格变化的效应分解图，包含预算线、无差异曲线 U1 和 U2，以及替代效应、收入效应和总效应的方向标注。"
+        }
+      ]
+    },
+    {
+      "key": "2019-802-micro-1902-X3",
+      "questionCode": "1902 X3",
+      "year": 2019,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1902 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1902-x3-labor-leisure.png",
+          "width": 380,
+          "height": 728,
+          "placement": "before-marker",
+          "marker": "（3）",
+          "caption": "劳动与闲暇选择：图 1 为原消费均衡，图 2 为加班工资提高后的预算线与可能的均衡",
+          "alt": "纵轴为商品消费额 X，横轴为闲暇。图 1 展示预算线 AB 与均衡点 E1；图 2 展示加班工资提高后的折线预算约束及可能的均衡点 E2。"
+        }
+      ]
+    },
+    {
+      "key": "2018-801-micro-1801-X1",
+      "questionCode": "1801 X1",
+      "year": 2018,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1801 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/1801-x1-production-costs.png",
+          "width": 524,
+          "height": 454,
+          "placement": "before-marker",
+          "marker": "（2）",
+          "caption": "企业生产决策与成本曲线示意图",
+          "alt": "价格与产量坐标图，展示 MC、AC、AVC、AFC 曲线，以及 P1、P2、P3 三种价格水平和对应产量 Q1、Q2、Q3。"
+        }
+      ]
+    },
+    {
+      "key": "2021-802-micro-2102-X2",
+      "questionCode": "2102 X2",
+      "year": 2021,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2102 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/2102-x2-short-run-supply.png",
+          "width": 1016,
+          "height": 348,
+          "placement": "answer-end",
+          "caption": "停止营业点与短期供给曲线示意图",
+          "alt": "左图展示 SMC、SAC、SAVC 曲线及停止营业点；右图展示从 SAVC 最低点起向右上方延伸的短期供给曲线 S。"
+        }
+      ]
+    },
+    {
+      "key": "2021-802-micro-2102-X1",
+      "questionCode": "2102 X1",
+      "year": 2021,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2102 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/2102-x1-consumer-surplus.png",
+          "width": 426,
+          "height": 320,
+          "placement": "before-marker",
+          "caption": "技术进步与消费者福利变化",
+          "alt": "供给曲线由 Qs 下移至 Qs′，均衡点由 A 移至 D，均衡价格下降、数量增加。",
+          "marker": "（3）"
+        },
+        {
+          "src": "assets/answer-images/2102-x1-welfare-comparison.png",
+          "width": 430,
+          "height": 328,
+          "placement": "answer-end",
+          "caption": "技术进步后的消费者与生产者福利比较",
+          "alt": "供给曲线下移后的均衡变化及 A、D、G 等辅助点，用于比较消费者和生产者的福利变化。"
+        }
+      ]
+    },
+    {
+      "key": "2020-801-micro-2001-X1",
+      "questionCode": "2001 X1",
+      "year": 2020,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2001 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/2001-x1-equilibrium-surplus.png",
+          "width": 366,
+          "height": 248,
+          "placement": "before-marker",
+          "marker": "（2）",
+          "caption": "市场均衡与消费者、生产者剩余",
+          "alt": "供需曲线相交于价格 50、数量 100 的均衡点，标示消费者剩余 5000 和生产者剩余 2500。"
+        },
+        {
+          "src": "assets/answer-images/2001-x1-price-control.png",
+          "width": 356,
+          "height": 250,
+          "placement": "before-marker",
+          "marker": "（3）",
+          "caption": "价格管制与无谓损失",
+          "alt": "价格管制为 20 时，供给量为 40，需求量为 130；阴影三角形表示无谓损失。"
+        }
+      ]
+    },
+    {
+      "key": "2018-802-micro-1802-X4",
+      "questionCode": "1802 X4",
+      "year": 2018,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1802 X4】",
+      "images": [
+        {
+          "src": "assets/answer-images/1802-x4-market-surplus.png",
+          "width": 454,
+          "height": 296,
+          "placement": "before-marker",
+          "caption": "市场均衡与消费者、生产者剩余",
+          "alt": "需求与供给相交于价格 15、数量 15 的均衡点 E，图中标出消费者剩余 CS 和生产者剩余 PS。",
+          "marker": "(3)"
+        },
+        {
+          "src": "assets/answer-images/1802-x4-subsidy.png",
+          "width": 440,
+          "height": 294,
+          "placement": "answer-end",
+          "caption": "单位补贴与市场均衡",
+          "alt": "单位补贴 3 形成消费者购买价格与生产者出售价格之间的价差，均衡数量增至 17。"
+        }
+      ]
+    },
+    {
+      "key": "2017-801-micro-1701-X3",
+      "questionCode": "1701 X3",
+      "year": 2017,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1701 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1701-x3-monopoly-surplus.png",
+          "width": 366,
+          "height": 226,
+          "placement": "before-marker",
+          "marker": "(2)",
+          "caption": "垄断均衡与消费者剩余示意图",
+          "alt": "价格与数量坐标图，展示需求线、边际收益线及水平边际成本线，阴影三角形 ABC 表示不实行价格歧视时的消费者剩余。"
+        }
+      ]
+    },
+    {
+      "key": "2016-802-micro-1602-X1",
+      "questionCode": "1602 X1",
+      "year": 2016,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1602 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/1602-x1-payoff-matrix.png",
+          "width": 982,
+          "height": 234,
+          "placement": "before-marker",
+          "marker": "由以上的划线法我们知道",
+          "caption": "厂商 A、B 合作与不合作的支付矩阵",
+          "alt": "收益按厂商 A、B 排列：双方合作为（13194，12931）；A 合作、B 不合作为（12088，13484）；A 不合作、B 合作为（13730，11858）；双方不合作为（12644，12435）。"
+        }
+      ]
+    },
+    {
+      "key": "2024-801-micro-2401-X2",
+      "questionCode": "2401 X2",
+      "year": 2024,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2401 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/2401-x2-question-payoff-matrix.png",
+          "width": 906,
+          "height": 238,
+          "target": "question",
+          "placement": "question-end",
+          "caption": "甲、乙的博弈支付矩阵",
+          "alt": "甲选择上或下，乙选择左或右。收益依次为：上左（3，9），上右（B，7），下左（A，5），下右（4，4）。"
+        }
+      ]
+    },
+    {
+      "key": "2019-802-micro-1902-X1",
+      "questionCode": "1902 X1",
+      "year": 2019,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1902 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/1902-x1-payoff-matrix.png",
+          "width": 938,
+          "height": 216,
+          "placement": "before-marker",
+          "marker": "(2) 若d=7",
+          "caption": "甲、乙的支付矩阵",
+          "alt": "甲选择 X 或 Y，乙选择 A 或 B。收益按甲、乙排列：XA 为（4，2），XB 为（2，c），YA 为（d，3），YB 为（3，1）。"
+        }
+      ]
+    },
+    {
+      "key": "2023-801-micro-2301-X2",
+      "questionCode": "2301 X2",
+      "year": 2023,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2301 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/2301-x2-tax-deadweight-loss.png",
+          "width": 1120,
+          "height": 368,
+          "placement": "before-marker",
+          "caption": "完全竞争下征税与无谓损失",
+          "alt": "左右两图分别展示对生产者和消费者征从量税，税后交易量下降，阴影三角形表示无谓损失。",
+          "marker": "（2）"
+        },
+        {
+          "src": "assets/answer-images/2301-x2-externality-tax.png",
+          "width": 680,
+          "height": 382,
+          "placement": "answer-end",
+          "caption": "负外部性条件下征税与社会最优产量",
+          "alt": "征税使私人边际成本上升至社会边际成本，产量从私人最优 Qp 降至社会最优 Qs。"
+        }
+      ]
+    },
+    {
+      "key": "2021-801-micro-2101-X1",
+      "questionCode": "2101 X1",
+      "year": 2021,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2101 X1】",
+      "images": [
+        {
+          "src": "assets/answer-images/2101-x1-competitive-externality-tax.png",
+          "width": 594,
+          "height": 446,
+          "placement": "before-marker",
+          "marker": "（2）对于垄断企业",
+          "caption": "竞争性企业征收外部成本税后的产量调整",
+          "alt": "价格与产量图：竞争性企业的价格线等于边际收益；征收等于外部成本的税收后，私人边际成本上移至社会边际成本，产量由 Q1 降至 Q2。"
+        },
+        {
+          "src": "assets/answer-images/2101-x1-monopoly-externality-tax.png",
+          "width": 628,
+          "height": 508,
+          "placement": "before-marker",
+          "marker": "【进一步说明 1】",
+          "caption": "垄断企业征收外部成本税后的产量调整",
+          "alt": "垄断市场的价格与产量图：展示需求曲线 dm、边际收益 MRm、私人边际成本 MCp、社会边际成本 MCs 及征税后的 MCp+t2，并标出 Q1、Q2、Q3、Q4 和均衡点 A、B、C、D。"
+        }
+      ]
+    },
+    {
+      "key": "2020-802-micro-2002-X2",
+      "questionCode": "2002 X2",
+      "year": 2020,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【2002 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/2002-x2-externality-tax.png",
+          "width": 1026,
+          "height": 294,
+          "placement": "before-marker",
+          "marker": "（4）题干的关键假设",
+          "caption": "对生产者或消费者征税时的外部性矫正",
+          "alt": "左图表示对生产者征税，私人边际成本 MCp 上移至社会边际成本 MCs；右图表示对消费者征税，需求曲线下移。两种方式都使产量由 Qp 降至社会最优产量 Qs。"
+        },
+        {
+          "src": "assets/answer-images/2002-x2-externality-subsidy.png",
+          "width": 408,
+          "height": 302,
+          "placement": "answer-end",
+          "caption": "负外部性下补贴造成的额外福利损失",
+          "alt": "负外部性市场中，补贴使产量从已经过高的 Qp 增加到 Qa，阴影三角形表示进一步增加的无谓损失。"
+        }
+      ]
+    },
+    {
+      "key": "2020-802-macro-2002-X3",
+      "questionCode": "2002 X3",
+      "year": 2020,
+      "course": "802",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【2002 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/2002-x3-gdp-price-quantity-table.png",
+          "width": 1022,
+          "height": 170,
+          "target": "question",
+          "placement": "before-marker",
+          "marker": "（1）",
+          "caption": "2016—2017 年三种商品的价格与数量",
+          "alt": "三种商品价格与数量表：2016 年，a 的价格为 20、数量为 3，b 的价格为 16、数量为 60，c 的价格为 45、数量为 40；2017 年，a 的价格为 23、数量为 4，b 的价格为 15、数量为 70，c 的价格为 50、数量为 40。"
+        }
+      ]
+    },
+    {
+      "key": "2019-802-micro-1902-X2",
+      "questionCode": "1902 X2",
+      "year": 2019,
+      "course": "802",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1902 X2】",
+      "images": [
+        {
+          "src": "assets/answer-images/1902-x2-externality-efficiency.png",
+          "width": 598,
+          "height": 452,
+          "placement": "before-marker",
+          "marker": "（3）要实现有效率的产出水平",
+          "caption": "剧院市场的私人均衡与社会最优产量",
+          "alt": "需求曲线 d 代表私人边际收益 MRp，社会边际收益 MRs 位于其上方；供给曲线 s 代表私人边际成本 MCp，社会边际成本 MCs 位于其上方。市场均衡产量为 Q1，社会最优产量为 Q2。"
+        },
+        {
+          "src": "assets/answer-images/1902-x2-externality-tax-policy.png",
+          "width": 1200,
+          "height": 448,
+          "placement": "answer-end",
+          "caption": "通过消费税或生产税实现社会最优产量",
+          "alt": "左图表示对消费者征税使需求曲线由 d 下移至 d′；右图表示对生产者征税使供给曲线由 s 上移至 s′。两种政策都将产量由 Q1 调整到 Q2。"
+        }
+      ]
+    },
+    {
+      "key": "2016-801-micro-1601-X3",
+      "questionCode": "1601 X3",
+      "year": 2016,
+      "course": "801",
+      "discipline": "微观经济学",
+      "questionPrefix": "【1601 X3】",
+      "images": [
+        {
+          "src": "assets/answer-images/1601-x3-competitive-minimum-wage.png",
+          "width": 644,
+          "height": 366,
+          "placement": "before-marker",
+          "marker": "（3）当劳动力市场是买方垄断时",
+          "caption": "完全竞争劳动力市场中的最低工资与失业",
+          "alt": "工资与劳动力数量图：劳动供给 Ns 与劳动需求 Nd 相交于均衡工资 ωf。最低工资提高至 ω1 后，出现非自愿失业和自愿失业。"
+        },
+        {
+          "src": "assets/answer-images/1601-x3-monopsony-minimum-wage.png",
+          "width": 806,
+          "height": 434,
+          "placement": "answer-end",
+          "caption": "买方垄断劳动力市场中最低工资对就业的影响",
+          "alt": "工资与劳动投入图：展示劳动供给 Sfm、劳动需求 D(VMP)以及不同最低工资下的分段边际要素成本 MFCm。最低工资从 ωmin1 提高到 ωmin2 时，就业量由 L1 增加到 L2；最优水平 ωc 对应就业量 Lc。"
+        }
+      ]
+    },
+    {
+      "key": "2021-802-political-2102-J",
+      "questionCode": "2102 J",
+      "year": 2021,
+      "course": "802",
+      "discipline": "政治经济学",
+      "questionPrefix": "【2102 J】",
+      "images": [
+        {
+          "src": "assets/answer-images/2102-j-social-product-table.png",
+          "width": 1166,
+          "height": 332,
+          "target": "question",
+          "placement": "before-marker",
+          "marker": "1. 简单再生产",
+          "caption": "社会总产品的两部类构成",
+          "alt": "社会总产品表：列为 C、V、M；第一部类分别为 I(C)、I(V)、I(M)，第二部类分别为 II(C)、II(V)、II(M)。"
+        }
+      ]
+    },
+    {
+      "key": "practice-55fa90f646089bdf901a1520",
+      "questionId": "practice-55fa90f646089bdf901a1520",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【效用、无差异曲线和预算线】市场上黄瓜价格",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-55fa90f6-budget-indifference.png",
+          "width": 420,
+          "height": 398,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "无差异曲线是一条条",
+          "alt": "张三的无差异曲线与预算线，b为相切点，a为横轴上的最优消费点",
+          "caption": "无差异曲线与预算线"
+        }
+      ]
+    },
+    {
+      "key": "practice-ba45d0e4554ec30b460622a5",
+      "questionId": "practice-ba45d0e4554ec30b460622a5",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【劳动力要素供给】请解释劳动供给曲线为什么会“背弯”？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-ba45d0e4-labor-supply.png",
+          "width": 798,
+          "height": 426,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "工资扩展线与向后弯曲的劳动供给曲线",
+          "alt": "左图为工资变化下的闲暇与收入选择，右图为向后弯曲的劳动供给曲线。"
+        }
+      ]
+    },
+    {
+      "key": "practice-d7dfa80737a7cb5300e1791e",
+      "questionId": "practice-d7dfa80737a7cb5300e1791e",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【税收】已知消费者的效用函数 $U(X_1,X_2)=X_1X_2,P_1=1,P_2=2,I=24$。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-d7dfa807-tax-utility.png",
+          "width": 404,
+          "height": 242,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "总额税与从量税对消费者效用的影响",
+          "alt": "预算线与无差异曲线图，显示初始效用72、总额税后效用40.5及从量税后效用36。"
+        }
+      ]
+    },
+    {
+      "key": "practice-0b99cef6e4330be9b0750777",
+      "questionId": "practice-0b99cef6e4330be9b0750777",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【征税—退税】政府对汽油征税",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-0b99cef6-gasoline-tax.png",
+          "width": 402,
+          "height": 248,
+          "target": "answer",
+          "placement": "before-marker",
+          "caption": "",
+          "alt": "汽油征税后预算线变化，最优消费点从A移至B。",
+          "marker": "(2)向消费者征收汽油税"
+        },
+        {
+          "src": "assets/answer-images/practice-0b99cef6-gasoline-rebate.png",
+          "width": 386,
+          "height": 248,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "汽油征税及退税方案下的预算线与消费点A、B、C。"
+        }
+      ]
+    },
+    {
+      "key": "practice-c03b7085d74d859fe1f33d74",
+      "questionId": "practice-c03b7085d74d859fe1f33d74",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【补贴——比例补贴与定额补贴】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-c03b7085-subsidy-comparison.png",
+          "width": 400,
+          "height": 338,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "①对商品 X 进行比例补贴",
+          "caption": "",
+          "alt": "比例补贴与定额补贴的预算线和无差异曲线比较，展示AB、AC、DF及最优选择点E1、E2、E3。"
+        }
+      ]
+    },
+    {
+      "key": "practice-99b9ff41678bde1b558d704f",
+      "questionId": "practice-99b9ff41678bde1b558d704f",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【补贴——食品券与现金】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-99b9ff41-food-vouchers.png",
+          "width": 372,
+          "height": 250,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "食品券与现金补贴下的家庭预算线比较，横轴为食品量，纵轴为其他商品量。"
+        }
+      ]
+    },
+    {
+      "key": "practice-0a3ed4f13e315dc7ac822834",
+      "questionId": "practice-0a3ed4f13e315dc7ac822834",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "日本福山核电站泄露后，中国的消费者大量囤积碘盐",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-0a3ed4f1-salt-consumers.png",
+          "width": 684,
+          "height": 312,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "A类消费者错误地认为碘盐",
+          "caption": "",
+          "alt": "A类和B类消费者的碘盐需求曲线及价格变化。"
+        },
+        {
+          "src": "assets/answer-images/practice-0a3ed4f1-salt-market.png",
+          "width": 298,
+          "height": 296,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "（2）由右图所知",
+          "caption": "",
+          "alt": "碘盐市场需求右移后的均衡价格、数量和生产者剩余变化。"
+        }
+      ]
+    },
+    {
+      "key": "practice-3e83dfcac2a471eed07f5771",
+      "questionId": "practice-3e83dfcac2a471eed07f5771",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "国庆长假时,商品普遍打折,但外出旅游却发现门票变贵了",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-3e83dfca-holiday-supply-demand.png",
+          "width": 502,
+          "height": 222,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "1）对于普通商品",
+          "caption": "",
+          "alt": "图a表示普通商品供给与需求同时增加，图b表示旅游供给不变而需求增加。"
+        }
+      ]
+    },
+    {
+      "key": "practice-9a063cdfb4903f6095a601b7",
+      "questionId": "practice-9a063cdfb4903f6095a601b7",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "在中国北方许多大城市，由于水资源不足造成居民用水紧张。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-9a063cdf-water-consumer-surplus.png",
+          "width": 296,
+          "height": 256,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "（2）对生产资源的有利效应",
+          "caption": "",
+          "alt": "自来水需求曲线与价格上升导致消费者剩余减少的示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-28c3bd0d55f8129fe9046219",
+      "questionId": "practice-28c3bd0d55f8129fe9046219",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【短期供给曲线】试证明完全竞争市场条件下企业短期供给曲线是边际成本曲线的一部分。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-28c3bd0d-short-run-supply.png",
+          "width": 554,
+          "height": 242,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "仔细分析可以看到",
+          "caption": "",
+          "alt": "完全竞争厂商短期边际成本、平均可变成本及短期供给曲线示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-83b3b8c84fd3c391b0937b55",
+      "questionId": "practice-83b3b8c84fd3c391b0937b55",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【短期生产与短期成本】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-83b3b8c8-production-cost.png",
+          "width": 840,
+          "height": 266,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "(1) ",
+          "caption": "",
+          "alt": "图A为劳动边际产量与平均产量曲线，图B为短期边际成本与平均可变成本曲线。"
+        }
+      ]
+    },
+    {
+      "key": "practice-0e00cadeecaa91a30a8b4ee6",
+      "questionId": "practice-0e00cadeecaa91a30a8b4ee6",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【生产的三阶段】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-0e00cade-production-stages.png",
+          "width": 486,
+          "height": 380,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "在第Ⅰ阶段",
+          "caption": "",
+          "alt": "短期生产三阶段图，展示总产量、平均产量和边际产量曲线及阶段分界。"
+        }
+      ]
+    },
+    {
+      "key": "practice-09ccc08a94dd75f16c1524b9",
+      "questionId": "practice-09ccc08a94dd75f16c1524b9",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【弹性与剩余计算】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-09ccc08a-elasticity-surplus.png",
+          "width": 202,
+          "height": 140,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "（2）如果商品",
+          "caption": "",
+          "alt": "需求曲线x等于100除以Px，价格由1升至2、需求量由100降至50时消费者剩余的变化。"
+        }
+      ]
+    },
+    {
+      "key": "practice-269edccec6e406b9c162b0e9",
+      "questionId": "practice-269edccec6e406b9c162b0e9",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【税收政策】试论述销售税对社会福利和市场效率的影响",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-269edcce-tax-welfare.png",
+          "width": 254,
+          "height": 260,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "如图1所示",
+          "caption": "",
+          "alt": "图a：销售税对消费者剩余、生产者剩余及社会福利的影响。"
+        },
+        {
+          "src": "assets/answer-images/practice-269edcce-tax-incidence.png",
+          "width": 570,
+          "height": 290,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "1)当供给曲线弹性",
+          "caption": "",
+          "alt": "图b和图c：不同供求弹性下买卖双方的税收负担。"
+        }
+      ]
+    },
+    {
+      "key": "practice-385b01adaed72810cdb9363a",
+      "questionId": "practice-385b01adaed72810cdb9363a",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【税收政策】短期内的香烟需求完全缺乏弹性",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-385b01ad-cigarette-tax.png",
+          "width": 630,
+          "height": 280,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "香烟征税的短期与长期税负分析：左图为对生产者征税，右图为对消费者征税。"
+        }
+      ]
+    },
+    {
+      "key": "practice-423e8eecd0109e2f8eaf2683",
+      "questionId": "practice-423e8eecd0109e2f8eaf2683",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【价格管制与补贴政策】棉花市场需求函数",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-423e8eec-cotton-price-subsidy.png",
+          "width": 752,
+          "height": 274,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "(2) 如图 a 所示",
+          "caption": "",
+          "alt": "棉花市场最低价格收购与从量补贴政策下的供求及福利比较图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-90a15a530b46f442f0626dbc",
+      "questionId": "practice-90a15a530b46f442f0626dbc",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【价格管制与数量管制政策】国内对牛奶实行最低价格保护政策",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-90a15a53-milk-price-floor.png",
+          "width": 394,
+          "height": 288,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "答：消费者剩余变化量为：",
+          "caption": "",
+          "alt": "牛奶最低价格保护与产量限制的供求图，标示价格0.11和0.13以及数量130、135和140。"
+        }
+      ]
+    },
+    {
+      "key": "practice-b5ca0580c12221265bc926d1",
+      "questionId": "practice-b5ca0580c12221265bc926d1",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【 数量管制与垄断租金】",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-b5ca0580-taxi-economic-rent.png",
+          "width": 320,
+          "height": 316,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "由于出租车运营牌照发放数量有限",
+          "caption": "",
+          "alt": "经济租金供求图，均衡点为E，均衡报酬为R0，均衡数量为Q0，AR0E区域表示经济租金。"
+        }
+      ]
+    },
+    {
+      "key": "practice-d3f2ce90f9b6276ba7083c04",
+      "questionId": "practice-d3f2ce90f9b6276ba7083c04",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【国际市场与关税政策】一个小国生产且消费软糖",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-d3f2ce90-trade-tariff.png",
+          "width": 318,
+          "height": 268,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "软糖市场开放贸易及征收关税后的供求变化与福利损失示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-358a2b3f33328ede6fa474e8",
+      "questionId": "practice-358a2b3f33328ede6fa474e8",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "我们往往能看到这样的现象：每当春节临近的时候",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-358a2b3f-vegetable-supply-demand.png",
+          "width": 308,
+          "height": 236,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "　　从需求的角度讲",
+          "caption": "",
+          "alt": "春节蔬菜市场需求曲线右移、供给曲线左移，均衡价格从P1升至P2。"
+        }
+      ]
+    },
+    {
+      "key": "practice-2a29184caf5dc53d08f44f2d",
+      "questionId": "practice-2a29184caf5dc53d08f44f2d",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "某地房地产市场十分兴旺，房价以逐月2%的速度上涨。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-2a29184c-housing-market.png",
+          "width": 338,
+          "height": 226,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "新房供给固定为191套时，定价与市场价格下的消费者剩余和生产者剩余示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-490b21ca6bbe2409e2f6eb0c",
+      "questionId": "practice-490b21ca6bbe2409e2f6eb0c",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【垄断的效率损失】请画图分析为什么垄断会导致低效率和社会福利的损失？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-490b21ca-monopoly-welfare-loss.png",
+          "width": 338,
+          "height": 250,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "社会福利受损:",
+          "caption": "",
+          "alt": "完全竞争与垄断的均衡价格、产量及社会福利净损失示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-a40f0dee78eeae219f564eb4",
+      "questionId": "practice-a40f0dee78eeae219f564eb4",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【垄断管制】面对不同的行业，政府如何对垄断进行公共管制？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-a40f0dee-increasing-cost.png",
+          "width": 330,
+          "height": 256,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "如右图所示,在厂商递增成本下",
+          "caption": "",
+          "alt": "递增成本下的垄断价格与产量管制示意图。"
+        },
+        {
+          "src": "assets/answer-images/practice-a40f0dee-decreasing-cost.png",
+          "width": 362,
+          "height": 260,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "如下图所示，由于平均成本曲线",
+          "caption": "",
+          "alt": "递减成本下的垄断价格与产量管制示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-ee1deb16e9f277e147d312ac",
+      "questionId": "practice-ee1deb16e9f277e147d312ac",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【公共物品】若市场上只有 A 和 B 两个消费者",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-ee1deb16-public-private-goods-demand.png",
+          "width": 630,
+          "height": 294,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "公共物品需求纵向加总与私人物品需求横向加总的市场均衡对比图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-31189f841252137071c95ba3",
+      "questionId": "practice-31189f841252137071c95ba3",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【外部性】假设垄断厂商的成本函数是 $c(x)=\\beta x^2$，但是商品 $x$ 的每单位产出造成的边际外部成本是 $B(x)=\\gamma x$。假设需求曲线是 $p(x)=A-\\alpha x$，请画图分析并求解：",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-31189f84-monopoly-external-cost.png",
+          "width": 372,
+          "height": 316,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "垄断厂商私人边际成本、社会边际成本、边际收益与需求曲线示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-3f12cd736f65e5bacebad9b9",
+      "questionId": "practice-3f12cd736f65e5bacebad9b9",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【最低工资法、买方垄断与劳动力市场均衡】最低工资法一直受到争议，有人认为增加了失业，有人不这么认为。问题：",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-3f12cd73-minimum-wage-monopsony.png",
+          "width": 372,
+          "height": 260,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "S，MC，VMP分别为劳动力供给曲线",
+          "caption": "",
+          "alt": "买方垄断劳动力市场中最低工资对工资和就业量的影响示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-0666d104883f488e78e9cef3",
+      "questionId": "practice-0666d104883f488e78e9cef3",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【房地产市场的信息不对称】目前我国商品房交易中普遍存在着对商品房质量的信息不对称现象，即房地产开发商对商品房质量的了解程度远比购房的居民多。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-0666d104-housing-asymmetric-information.png",
+          "width": 552,
+          "height": 260,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "（1）如图a所示",
+          "caption": "",
+          "alt": "信息对称和信息不对称条件下，高质量与低质量商品房的供求均衡对比图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-2d78a476d37afe4ac9ed416c",
+      "questionId": "practice-2d78a476d37afe4ac9ed416c",
+      "source": "经济综合习题汇编",
+      "discipline": "微观经济学",
+      "questionPrefix": "【土地要素供给】土地的供给曲线为什么垂直？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-2d78a476-land-supply.png",
+          "width": 290,
+          "height": 248,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "在分析土地供给曲线时",
+          "caption": "",
+          "alt": "土地供给曲线在既定数量处垂直，不随土地价格变化。"
+        }
+      ]
+    },
+    {
+      "key": "practice-6583a7364aa10ac65c4671c3",
+      "questionId": "practice-6583a7364aa10ac65c4671c3",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【名义GDP、实际GDP与GDP平减指数】假设某个经济社会只生产三种产品：衣服、大米、房子。它们在2015年和2016年的产量和价格如下表所示，据此回答下列问题：",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-6583a736-gdp-data-table.png",
+          "width": 920,
+          "height": 228,
+          "target": "question",
+          "placement": "before-marker",
+          "marker": "(1)请写出 GDP 的概念。",
+          "caption": "",
+          "alt": "2015年和2016年产量与价格表：衣服分别为100、50和120、50；大米为300、10和300、15；房子为50、100和60、120。"
+        }
+      ]
+    },
+    {
+      "key": "practice-c180340151120a2fb7b85f69",
+      "questionId": "practice-c180340151120a2fb7b85f69",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【IS 曲线】税率增加如何影响 IS 曲线、均衡收入和利率？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-c1803401-tax-rate-is-lm.png",
+          "width": 250,
+          "height": 218,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "税率上升使IS曲线变陡，在LM曲线不变时均衡收入和利率下降。"
+        }
+      ]
+    },
+    {
+      "key": "practice-7d1aaae92fd8a9144b05106a",
+      "questionId": "practice-7d1aaae92fd8a9144b05106a",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【LM 曲线】试用四象限法推导 LM 曲线，并说说 LM 曲线的三个不同斜率区域的含义，及其对货币政策的影响。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-7d1aaae9-lm-four-quadrants.png",
+          "width": 536,
+          "height": 436,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "图 A,货币投机性需求",
+          "caption": "",
+          "alt": "通过货币投机需求、固定货币供给和交易需求，用四象限法推导LM曲线。"
+        }
+      ]
+    },
+    {
+      "key": "practice-9473f279806ef46800f7f8c0",
+      "questionId": "practice-9473f279806ef46800f7f8c0",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【IS-LM 模型、财政政策、货币政策】用 IS-LM 模型说明为什么凯恩斯主义强调财政政策的作用，而货币主义者强调货币政策的作用。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-9473f279-is-lm-policy-extremes.png",
+          "width": 614,
+          "height": 266,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "凯恩斯主义极端与古典主义极端下财政政策和货币政策的IS-LM对比图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-7ce82cb8759bd07665baeed0",
+      "questionId": "practice-7ce82cb8759bd07665baeed0",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【不同的AS】请问：\n（1）AS 的含义；\n（2）图 1、图 2 和图 3 中的 AS 为什么不同？",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-7ce82cb8-as-curve-types.png",
+          "width": 548,
+          "height": 184,
+          "target": "question",
+          "placement": "question-end",
+          "caption": "",
+          "alt": "三种总供给曲线：图a为垂直AS，图b为向右上方倾斜的AS，图c为水平AS。"
+        }
+      ]
+    },
+    {
+      "key": "practice-30ef885722dab24f43654c1b",
+      "questionId": "practice-30ef885722dab24f43654c1b",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【不同的AS】有的人在宏观经济学分析中，短期看需求，长期看供给。谈谈你对这句话的理解。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-30ef8857-short-long-run-as.png",
+          "width": 672,
+          "height": 318,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "（2）长期看供给：",
+          "caption": "",
+          "alt": "短期总需求增加与长期总供给增加对产出和价格影响的对比图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-2e0e6e37ad7425b2987514ff",
+      "questionId": "practice-2e0e6e37ad7425b2987514ff",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【AD-AS 模型的政策应用】用总需求和总供给曲线的互动,说明宏观经济中的萧条、高涨(或过热)和滞胀的状态。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-2e0e6e37-demand-expansion.png",
+          "width": 298,
+          "height": 270,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "图a：总需求增加时，经济由萧条转向高涨，产出和价格水平上升。"
+        },
+        {
+          "src": "assets/answer-images/practice-2e0e6e37-stagflation.png",
+          "width": 286,
+          "height": 270,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "图b：负向供给冲击使总供给曲线左移，产出下降、价格上升，形成滞胀。"
+        }
+      ]
+    },
+    {
+      "key": "practice-395f3deacf894e3986e8e54a",
+      "questionId": "practice-395f3deacf894e3986e8e54a",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【AD-AS 模型的政策应用】2020 年新冠病毒在全球蔓延，对世界经济造成了巨大的冲击。请用总供给—总需求模型分析此次疫情对我国经济造成的影响，你认为政府会做出怎样的应对。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-395f3dea-pandemic-ad-as.png",
+          "width": 284,
+          "height": 188,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "面对疫情，政府应该会实行积极的财政政策",
+          "caption": "",
+          "alt": "疫情冲击下总需求由AD₁移至AD₂、总供给由AS₁移至AS₂的示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-21539d0a7c3f3004091ddd5d",
+      "questionId": "practice-21539d0a7c3f3004091ddd5d",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【IS-LM 模型与减税政策】假定政府要削減税收，试用IS—LM模型表示以下两种情况下减税的影响：",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-21539d0a-tax-cut-monetary-policy.png",
+          "width": 322,
+          "height": 250,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "减税使IS曲线右移，配合扩张性货币政策使LM曲线右移，与货币存量不变时的均衡结果对比。"
+        }
+      ]
+    },
+    {
+      "key": "practice-2c4cfaadaa9172046e11e534",
+      "questionId": "practice-2c4cfaadaa9172046e11e534",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【通货膨胀】请简述通货膨胀的原因。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-2c4cfaad-demand-pull.png",
+          "width": 244,
+          "height": 244,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "如右图所示，总供给曲线 AS 初始呈水平状",
+          "caption": "",
+          "alt": "需求拉动型通货膨胀：总需求曲线右移引起价格水平上涨。"
+        },
+        {
+          "src": "assets/answer-images/practice-2c4cfaad-cost-push.png",
+          "width": 254,
+          "height": 236,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "如右图所示，当总供给曲线为",
+          "caption": "",
+          "alt": "成本推动型通货膨胀：总供给曲线上移导致价格上涨、产出下降。"
+        }
+      ]
+    },
+    {
+      "key": "practice-c7ed3da5bcfd5b5c2f580962",
+      "questionId": "practice-c7ed3da5bcfd5b5c2f580962",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【菲利普斯曲线】说明短期菲利普斯曲线和长期菲利普斯曲线,以及他们的政策含义。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-c7ed3da5-phillips-curves.png",
+          "width": 622,
+          "height": 236,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "垂直于自然失业率水平的长期菲利普斯曲线表明",
+          "caption": "",
+          "alt": "附加预期的菲利普斯曲线，以及从短期菲利普斯曲线到长期垂直菲利普斯曲线的变化示意图。"
+        }
+      ]
+    },
+    {
+      "key": "practice-b8f262908bfbed98a664483f",
+      "questionId": "practice-b8f262908bfbed98a664483f",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【滞胀】如图所示,图中A点表示经济出现了什么问题? 如何解决这一问题?",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-b8f26290-stagflation-point-a.png",
+          "width": 542,
+          "height": 270,
+          "target": "question",
+          "placement": "question-end",
+          "caption": "",
+          "alt": "横轴为失业率、纵轴为通货膨胀率，A点位于向右下方倾斜的曲线上方。"
+        }
+      ]
+    },
+    {
+      "key": "practice-141bd1e3006ba75389178f6b",
+      "questionId": "practice-141bd1e3006ba75389178f6b",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【索洛增长模型与黄金律】假定经济体的总量生产函数为$Y=k^{0.5}L^{0.5}$，在2012年，劳动人均产出为4，储蓄率为0.5，劳动增长率为1%，资本折旧率为9%",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-141bd1e3-solow-output-convergence.png",
+          "width": 344,
+          "height": 250,
+          "target": "answer",
+          "placement": "answer-end",
+          "caption": "",
+          "alt": "劳动人均产出随时间增加，由4逐渐趋近稳态水平5。"
+        }
+      ]
+    },
+    {
+      "key": "practice-f7b84c6e136639837d523cee",
+      "questionId": "practice-f7b84c6e136639837d523cee",
+      "source": "经济综合习题汇编",
+      "discipline": "宏观经济学",
+      "questionPrefix": "【扩大消费的短期影响和长期影响】经济增长理论表明，高储蓄率有利于经济增长，然而，IS-LM 模型却显示增加消费能够提高产出，这无疑是一个矛盾的说法，请解释节俭悖论，即说明节俭（即高储蓄，低消费）对产出的影响。",
+      "images": [
+        {
+          "src": "assets/answer-images/practice-f7b84c6e-saving-consumption-output.png",
+          "width": 364,
+          "height": 584,
+          "target": "answer",
+          "placement": "before-marker",
+          "marker": "(3)节俭悖论：",
+          "caption": "",
+          "alt": "上图展示储蓄率提高后的稳态资本变化，下图展示消费增加使IS曲线右移、均衡产出增加。"
+        }
+      ]
+    }
+  ]
+}

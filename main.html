@@ -5,93 +5,389 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>叮咚802 - 主页面</title>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .content-section {
+            width: 1200px;
+            margin: 20px auto;
+            padding: 24px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+        }
+        .content-section .section-title {
+            width: fit-content;
+            margin: 0 auto 16px;
+            padding: 8px 28px;
+            background-color: #87CEFA;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .section-note {
+            text-align: center;
+            color: #999999;
+            font-style: italic;
+            font-size: 0.85rem;
+            margin-bottom: 16px;
+        }
+        /* Compact serpentine admissions roadmap. */
+        #swufe-kaoyan .timeline {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 36px 34px;
+            margin: 28px 0 32px;
+            padding: 8px 0;
+        }
+        .timeline-item { position: relative; min-width: 0; }
+        .timeline-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            min-height: 108px;
+            height: 100%;
+            padding: 18px 20px;
+            border: 1px solid #b9dfed;
+            border-radius: 14px;
+            background: #eef8fc;
+            color: #20465a;
+            font: inherit;
+            text-align: left;
+        }
+        button.timeline-body { cursor: help; transition: background-color 160ms ease, border-color 160ms ease; }
+        a.timeline-body { text-decoration: none; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease; }
+        .timeline-item:hover > a.timeline-body,
+        .timeline-item:hover > button.timeline-body,
+        .timeline-body:focus-visible,
+        .timeline-item.is-open > .timeline-body { background: #dff1fa; border-color: #67b4d3; }
+        .timeline-body:focus-visible { outline: 3px solid #247a9d; outline-offset: 4px; }
+        .timeline-time { display: block; font-size: 13px; line-height: 1.5; color: #366d86; margin-bottom: 6px; }
+        .timeline-title { display: block; font-weight: 700; font-size: 16px; line-height: 1.55; text-wrap: balance; }
+        .timeline-desc {
+            position: absolute;
+            z-index: 3;
+            top: calc(100% + 8px);
+            left: 0;
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 8px 28px rgba(31, 75, 96, .18);
+            color: #626b73;
+            font-size: 14px;
+            line-height: 1.75;
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+        }
+        .timeline-desc::before { content: ''; position: absolute; top: -10px; left: 0; width: 100%; height: 10px; }
+        .timeline-item:not(.is-dismissed):hover > .timeline-desc,
+        .timeline-item:not(.is-dismissed) > .timeline-body:focus-visible + .timeline-desc,
+        .timeline-item.is-open > .timeline-desc { visibility: visible; opacity: 1; pointer-events: auto; }
+        .timeline-arrow { position: absolute; width: 26px; height: 16px; top: calc(50% - 8px); right: -30px; color: #68adc9; pointer-events: none; }
+        .timeline-item[data-direction="left"] .timeline-arrow { right: auto; left: -30px; transform: rotate(180deg); }
+        .timeline-item[data-direction="down"] .timeline-arrow { top: auto; bottom: -26px; right: calc(50% - 13px); transform: rotate(90deg); }
+        @media (hover: none) {
+            .timeline-item:not(.is-open) > .timeline-desc { visibility: hidden; opacity: 0; pointer-events: none; }
+            button.timeline-body { cursor: pointer; }
+        }
+        @media (prefers-reduced-motion: reduce) { button.timeline-body, a.timeline-body { transition: none; } }
+        .section-content {
+            min-height: 200px;
+        }
+        .card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            width: 260px;
+            padding: 16px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            text-decoration: none;
+            color: inherit;
+            transition: box-shadow 0.3s;
+        }
+        .card:hover {
+            box-shadow: 0 4px 12px #87CEFA	;
+        }
+        .card-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #000000;
+        }
+        .card-divider {
+            border: none;
+            border-top: 1px solid #cccccc;
+            margin: 10px 0;
+        }
+        .card-desc {
+            font-size: 0.9rem;
+            color: #666666;
+        }
+        .card-body {
+            flex: 1;
+        }
+        .card-logo {
+            width: 90px;
+            height: auto;
+        }
+        .cards-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        /* 固定布局：页面排版不随窗口缩放而改变 */
+        body {
+            min-width: 1240px;
+        }
+        .main-header {
+            flex-direction: row;
+            text-align: left;
+        }
+        .header-left {
+            margin-right: 30px;
+            margin-bottom: 0;
+        }
+        .main-nav ul {
+            flex-wrap: nowrap;
+            justify-content: flex-start;
+        }
+        .nav-item {
+            margin: 0 5px;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/latest-news.css">
+<link rel="stylesheet" href="assets/site-header.css">
 </head>
 <body>
     <div class="main-container">
         <header class="main-header">
-            <div class="header-left">
-                <img src="avatar.jpg" alt="用户头像" class="header-avatar" id="headerAvatar">
-            </div>
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="main.html" class="nav-item active">首页</a></li>
-                    <li><a href="exam-situation-analysis.html" class="nav-item">考情分析</a></li>
-                    <li><a href="admission-analysis.html" class="nav-item">考录分析</a></li>
-                    <li><a href="materials-summary.html" class="nav-item">资料汇总</a></li>
+            <div class="header-left"><img src="avatar.jpg" alt="用户头像" class="header-avatar" id="headerAvatar"></div>
+            <nav class="main-nav" aria-label="主导航"><ul>
+                    <li><a href="main.html" class="nav-item active" aria-current="page">首页</a></li>
+                    <li><a href="information-list.html" class="nav-item">信息列表</a></li>
                     <li><a href="knowledge-point-analysis.html" class="nav-item">考点分析</a></li>
-                    <li><a href="#" class="nav-item">答疑汇总</a></li>
-                    <li><a href="public-courses.html" class="nav-item">公共课</a></li>
                     <li><a href="Quiz/quiz-app.html" class="nav-item">刷题中心</a></li>
-                </ul>
-            </nav>
+                    <li><a href="materials-summary.html" class="nav-item">资料汇总</a></li>
+                    <li><a href="professional-tutoring.html" class="nav-item">专业课辅导</a></li>
+            </ul></nav>
         </header>
-        <!-- 新增：header下方的两个内容区域 -->
-        <div class="header-content">
-            <!-- 区域1：研招信息 -->
-            <div class="info-section">
-                <h3 class="section-title">研招信息</h3>
-                <div class="info-links">
-                    <div class="link-row">
-                        <span class="link-item" onclick="window.location.href='exam-syllabus.html'">招生简章</span>
-                        <span class="separator">|</span>
-                        <span class="link-item" onclick="window.location.href='major-catalog.html'">专业目录</span>
-                    </div>
-                    <div class="link-row">
-                        <span class="link-item" onclick="window.location.href='reference-books.html'">参考用书</span>
-                        <span class="separator">|</span>
-                        <span class="link-item" onclick="window.location.href='cost-details.html'">费用明细</span>
-                    </div>
+        <!-- 板块一：西财考研 -->
+        <section class="content-section" id="latest-news" aria-labelledby="latest-news-title">
+            <h2 class="section-title" id="latest-news-title">最新消息</h2>
+            <p class="news-intro">关注考研资讯与重要通知</p>
+            <ul id="latest-news-list" data-limit="6" class="news-list" hidden></ul>
+            <p id="latest-news-empty" class="news-empty">暂无最新消息，后续将在这里更新。</p>
+        </section>
+        <section class="content-section" id="swufe-kaoyan">
+            <h2 class="section-title">招生官网</h2>
+            <p class="section-note">下述跳转链接会随官网同步更新</p>
+            <div class="timeline" role="list" aria-label="考研重要时间节点，悬停或聚焦查看说明">
+                <div class="timeline-item" role="listitem" style="grid-row: 1; grid-column: 1" data-direction="right">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13351.htm" aria-describedby="timeline-detail-1"><span class="timeline-time">10月上旬（10月8日左右）</span><span class="timeline-title">招生简章和招生专业目录发布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-1" role="tooltip">招生简章变动不大，可参考上一年；招生目录更重要，重点关注各专业计划招生名额。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 1; grid-column: 2" data-direction="right">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/12751.htm" aria-describedby="timeline-detail-2"><span class="timeline-time">10月上旬（10月8日左右）</span><span class="timeline-title">专业课大纲发布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-2" role="tooltip">关注各专业专业课考试是否有变动。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 1; grid-column: 3" data-direction="right">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/12761.htm" aria-describedby="timeline-detail-3"><span class="timeline-time">10月上旬（10月9-12日）</span><span class="timeline-title">预报名时间</span></a>
+                    <div class="timeline-desc" id="timeline-detail-3" role="tooltip">部分往届生不能预报名，尽量在预报名期间报名。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 1; grid-column: 4" data-direction="down">
+                    <button class="timeline-body" type="button" aria-describedby="timeline-detail-4"><span class="timeline-time">预计10月（10月15-25日）</span><span class="timeline-title">正式报名时间</span></button>
+                    <div class="timeline-desc" id="timeline-detail-4" role="tooltip">千万不要忘了报名！</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 2; grid-column: 4" data-direction="left">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/12791.htm" aria-describedby="timeline-detail-5"><span class="timeline-time">11月上旬（11月7日左右）</span><span class="timeline-title">推免生人数公布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-5" role="tooltip">影响统招生人数，统招生人数一般不少于计划名额的30%。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 2; grid-column: 3" data-direction="left">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/12781.htm" aria-describedby="timeline-detail-6"><span class="timeline-time">11月上旬</span><span class="timeline-title">考点网上确认</span></a>
+                    <div class="timeline-desc" id="timeline-detail-6" role="tooltip">按教育部要求办理。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 2; grid-column: 2" data-direction="left">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/12901.htm" aria-describedby="timeline-detail-7"><span class="timeline-time">考前一周左右</span><span class="timeline-title">考点公告</span></a>
+                    <div class="timeline-desc" id="timeline-detail-7" role="tooltip">公布具体考场位置等其他考点相关信息。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 2; grid-column: 1" data-direction="down">
+                    <button class="timeline-body" type="button" aria-describedby="timeline-detail-8"><span class="timeline-time">12月倒数第二个周末</span><span class="timeline-title">考试时间</span></button>
+                    <div class="timeline-desc" id="timeline-detail-8" role="tooltip">第一天考政治（上午）与外语（下午），第二天考业务课一（上午）与业务课二（下午）。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 3; grid-column: 1" data-direction="right">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13021.htm" aria-describedby="timeline-detail-9"><span class="timeline-time">2月中下旬（2月27日左右）</span><span class="timeline-title">初试成绩公布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-9" role="tooltip">西财一般不公布初试成绩排名。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 3; grid-column: 2" data-direction="right">
+                    <div class="timeline-body"><span class="timeline-time">公布成绩后三天内</span><span class="timeline-title">成绩复核</span></div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 3; grid-column: 3" data-direction="right">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13051.htm"><span class="timeline-time">3月中旬（3月16日左右）</span><span class="timeline-title">复核结果通知</span></a>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 3; grid-column: 4" data-direction="down">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13061.htm" aria-describedby="timeline-detail-12"><span class="timeline-time">3月中上旬（3月18日左右）</span><span class="timeline-title">国家线公布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-12" role="tooltip">必须过A类国家线，过了国家线还要看能否过西财分数线。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 4; grid-column: 4" data-direction="left">
+                    <a class="timeline-body" href="https://yzcx.swufe.edu.cn/chaxun/yzb/ss/2026/04fushi/01fsx/2026fsx.htm" aria-describedby="timeline-detail-13"><span class="timeline-time">3月中下旬</span><span class="timeline-title">复试线公布</span></a>
+                    <div class="timeline-desc" id="timeline-detail-13" role="tooltip">必须过复试线才可以进复试，单科走国家线。</div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 4; grid-column: 3" data-direction="left">
+                    <div class="timeline-body"><span class="timeline-time">3月中下旬</span><span class="timeline-title">复试名单公布</span></div>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 4; grid-column: 2" data-direction="left">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13071.htm"><span class="timeline-time">3月下旬</span><span class="timeline-title">各学院陆续开展复试</span></a>
+                    <svg class="timeline-arrow" viewBox="0 0 26 16" fill="none" aria-hidden="true"><path d="M2 8h21m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="timeline-item" role="listitem" style="grid-row: 4; grid-column: 1" data-direction="down">
+                    <a class="timeline-body" href="https://yz.swufe.edu.cn/info/1101/13131.htm"><span class="timeline-time">3月底4月初</span><span class="timeline-title">复试结果及拟录取名单公布</span></a>
                 </div>
             </div>
-            
-            <!-- 区域2：考试咨讯 -->
-            <div class="info-section">
-                <h3 class="section-title">考研指南</h3>
-                <div class="info-links">
-                    <div class="link-row">
-                        <span class="link-item" onclick="window.location.href='preliminary-guide.html'">初试指南</span>
-                        <span class="separator">|</span>
-                        <span class="link-item" onclick="window.location.href='reexamination-guide.html'">复试指南</span>
-                    </div>
-                    <div class="link-row">
-                        <span class="link-item" onclick="window.location.href='admission-analysis.html'">考录分析</span>
-                        <span class="separator">|</span>
-                        <span class="link-item" onclick="window.location.href='reexamination-line.html'">复试线</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <main class="main-content">
-            <div class="content-area">
-                <div class="latest-posts-section">
-                    <div class="latest-posts-left">
-                        <h3 class="section-title">⏰ 最新发布</h3>
-                        <ul class="posts-list">
-                            <li class="post-item">
-                                <a href="usage-guide.html" class="post-link">
-                                    <span class="post-title">📢 网站使用说明</span>
-                                    <span class="post-time">2026-03-02</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="latest-posts-right">
-                        <h3 class="section-title">🔍独家分析</h3>
-                        <ul class="posts-list">
-                            <li class="post-item">
-                                <a href="Exclusive analysis/2026年西财考研报考人数与分数线预测.html" class="post-link">
-                                    <span class="post-title">独家 | 2026年西财考研报考人数与分数线预测</span>
-                                    <span class="post-time">2026-01-24</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </main>
-    </div>
+        </section>
 
-    <script src="script.js"></script>
+        <!-- 板块二：数据分析 -->
+        <section class="content-section" id="data-analysis">
+            <h2 class="section-title">信息聚合</h2>
+            <div class="section-content">
+                <div class="cards-grid">
+                    <a href="https://www.swufeky.com/thread-12167-1-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">初试指南</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">有关西财考研的常见问答</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/thread-12146-1-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">初试书目</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">各专业初试参考教材和辅导用书</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/thread-12147-1-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">复试书目</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">各专业复试参考教材和辅导用书</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://wx008037930cdd6f42.h5.qingkaoyan.com/kaoyanEnergy/select/majors/" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">购书链接</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">经济学考研红宝书</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://shop.swufeky.com" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">小财考研人</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">官方网站，公众号，APP同名</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/forum-83-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">历年复试线</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">往年各学院复试线</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-title">估分排名</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">微信小程序：小财考研人估分排名</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </div>
+                    <a href="https://wx008037930cdd6f42.h5.qingkaoyan.com/kaoyanEnergy/select/majors/" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">数据查询</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">招生统计，考录统计，成绩分析等</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/thread-12165-1-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">复试指南</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">复试常见问题</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/article-60-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">调剂规则</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">西财调剂情况</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                    <a href="https://www.swufeky.com/thread-12166-1-1.html" target="_blank" rel="noopener noreferrer" class="card">
+                        <div class="card-body">
+                            <div class="card-title">奖学金</div>
+                            <hr class="card-divider">
+                            <div class="card-desc">西财奖学金</div>
+                        </div>
+                        <img src="Files/Photos/西财logo.png" alt="西财logo" class="card-logo">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script>
+        // Keyboard activation and touch offer the same details as hover.
+        const roadmap = document.querySelector('#swufe-kaoyan .timeline');
+        roadmap.querySelectorAll('button.timeline-body, a.timeline-body').forEach(button => {
+            const item = button.parentElement;
+            button.addEventListener('click', event => {
+                if (button.tagName === 'A') return;
+                if (event.detail === 0 || matchMedia('(hover: none)').matches) {
+                    const open = !item.classList.contains('is-open');
+                    roadmap.querySelectorAll('.is-open').forEach(node => node.classList.remove('is-open'));
+                    item.classList.toggle('is-open', open);
+                    item.classList.toggle('is-dismissed', !open);
+                }
+            });
+            item.addEventListener('pointerenter', () => item.classList.remove('is-dismissed'));
+            button.addEventListener('focus', () => item.classList.remove('is-dismissed'));
+            item.addEventListener('pointerleave', () => item.classList.remove('is-open', 'is-dismissed'));
+            item.addEventListener('focusout', () => item.classList.remove('is-open', 'is-dismissed'));
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') roadmap.querySelectorAll('.timeline-item').forEach(item => {
+                item.classList.remove('is-open');
+                item.classList.add('is-dismissed');
+            });
+        });
+        document.addEventListener('pointerdown', event => {
+            roadmap.querySelectorAll('.is-open').forEach(item => {
+                if (!item.contains(event.target)) item.classList.remove('is-open');
+            });
+        });
+    </script>
+<script src="assets/latest-news-data.js"></script>
+<script src="assets/latest-news.js"></script>
 </body>
 </html>

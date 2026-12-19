@@ -1,0 +1,8 @@
+[
+  {
+    "row": 65,
+    "field": "answer",
+    "tex": "\n\\begin{align*}\nY&=100 + 0.9(1 - t)Y + 200 - 500r + 200 + 100 - 0.12Y - 500r\\\\\n&= 600 + 0.6Y - 1000r\n\\end{align*}\n",
+    "error": "KaTeX parse error: {align*} can be used only in display mode."
+  }
+]
